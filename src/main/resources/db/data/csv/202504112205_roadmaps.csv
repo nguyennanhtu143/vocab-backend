@@ -1,0 +1,9 @@
+id,title,description,difficulty_level,total_words,estimated_duration_days,category,is_featured,is_active,created_by,created_at,updated_by,updated_at
+1,500 Từ vựng Cơ bản,Lộ trình học tập từ vựng tiếng Anh cơ bản với phương pháp khoa học,1,500,30,1,True,1,1001,2025-08-03 10:00:00,1002,2025-08-03 10:00:00
+2,Ngữ pháp Trung cấp,Hệ thống kiến thức ngữ pháp trung cấp giúp bạn nâng cao kỹ năng,2,1000,35,2,False,1,1001,2025-08-03 10:05:00,1002,2025-08-03 10:05:00
+3,Từ vựng nâng cao chuyên ngành,Tập trung từ vựng học thuật và chuyên ngành cho người học nâng cao,3,1500,40,3,True,1,1001,2025-08-03 10:10:00,1002,2025-08-03 10:10:00
+4,Giao tiếp hàng ngày,Các mẫu câu và tình huống giao tiếp thường gặp hàng ngày,1,2000,45,1,False,1,1001,2025-08-03 10:15:00,1002,2025-08-03 10:15:00
+5,Luyện nghe TOEIC,Nghe hiểu các đoạn hội thoại trong đề thi TOEIC,2,2500,50,2,True,1,1001,2025-08-03 10:20:00,1002,2025-08-03 10:20:00
+6,Viết luận IELTS,Hướng dẫn viết luận theo cấu trúc chuẩn IELTS,3,3000,55,3,False,1,1001,2025-08-03 10:25:00,1002,2025-08-03 10:25:00
+7,Phỏng vấn xin việc,Chuẩn bị kỹ năng phỏng vấn xin việc bằng tiếng Anh,1,3500,60,1,True,1,1001,2025-08-03 10:30:00,1002,2025-08-03 10:30:00
+8,Tiếng Anh du lịch,Từ vựng và tình huống giao tiếp khi đi du lịch,2,4000,65,2,False,1,1001,2025-08-03 10:35:00,1002,2025-08-03 10:35:00

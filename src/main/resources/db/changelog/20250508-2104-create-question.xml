@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.5.xsd">
+
+    <changeSet id="20250508-2104-create-question" author="tuna">
+        <createTable tableName="questions">
+            <column name="id" type="int" autoIncrement="true">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+            <column name="exercise_id" type="int">
+                <constraints nullable="false"/>
+            </column>
+            <column name="question_text" type="text">
+                <constraints nullable="false"/>
+            </column>
+            <column name="question_type" type="varchar(20)">
+                <constraints nullable="false"/>
+            </column>
+            <column name="image_url" type="varchar(255)"/>
+            <column name="audio_url" type="varchar(255)"/>
+            <column name="explanation" type="text"/>
+            <column name="vocabulary_id" type="bigint"/>
+            <column name="difficulty" type="tinyint">
+                <constraints nullable="false"/>
+            </column>
+            <column name="order_index" type="int" defaultValueNumeric="0"/>
+            <column name="created_at" type="bigint"/>
+            <column name="created_by" type="int"/>
+            <column name="last_updated_at" type="bigint"/>
+            <column name="last_updated_by" type="int"/>
+        </createTable>
+
+        <createIndex tableName="questions" indexName="idx_questions_exercise_id">
+            <column name="exercise_id"/>
+        </createIndex>
+        <createIndex tableName="questions" indexName="idx_questions_vocabulary_id">
+            <column name="vocabulary_id"/>
+        </createIndex>
+    </changeSet>
+
+    <changeSet id="20250626-0916-update-exercise-id-nullable" author="tuna">
+        <dropNotNullConstraint tableName="questions" columnName="exercise_id" columnDataType="int"/>
+    </changeSet>
+
+</databaseChangeLog> 

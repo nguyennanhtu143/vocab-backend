@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.5.xsd">
+
+    <changeSet id="20250402-1011-create-favorite-vocabularies" author="system">
+        <createTable tableName="favorite_vocabularies">
+            <column name="id" type="int" autoIncrement="true">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+            <column name="user_id" type="int">
+                <constraints nullable="false"/>
+            </column>
+            <column name="vocabulary_id" type="int">
+                <constraints nullable="false"/>
+            </column>
+            <column name="created_at" type="bigint"/>
+            <column name="created_by" type="int"/>
+        </createTable>
+
+        <createIndex tableName="favorite_vocabularies" indexName="idx_favorite_vocabularies_user_id">
+            <column name="user_id"/>
+        </createIndex>
+
+        <createIndex tableName="favorite_vocabularies" indexName="idx_favorite_vocabularies_vocabulary_id">
+            <column name="vocabulary_id"/>
+        </createIndex>
+
+        <addUniqueConstraint tableName="favorite_vocabularies"
+                             columnNames="user_id, vocabulary_id"
+                             constraintName="uk_favorite_vocabularies_user_vocabulary"/>
+    </changeSet>
+
+</databaseChangeLog>

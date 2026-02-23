@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.4.xsd">
+
+    <!-- Create tables first (assumed you have this already) -->
+
+    <!-- Import CSV data with separate changesets and explicit columns -->
+    <changeSet id="20250410-001" author="data-initializer">
+        <loadData tableName="levels"
+                  file="db/data/csv/202504102140_levels.csv"
+                  separator=","
+                  quotchar="&quot;"
+                  encoding="UTF-8"
+                  usePreparedStatements="true">
+            <column name="id" type="NUMERIC"/>
+            <column name="name" type="STRING"/>
+            <column name="description" type="STRING"/>
+            <column name="min_score" type="NUMERIC"/>
+            <column name="max_score" type="NUMERIC"/>
+            <column name="created_at" type="NUMERIC"/>
+            <column name="created_by" type="NUMERIC"/>
+            <column name="last_updated_at" type="NUMERIC"/>
+            <column name="last_updated_by" type="NUMERIC"/>
+        </loadData>
+    </changeSet>
+
+    <changeSet id="20250410-002" author="data-initializer">
+        <loadData tableName="topics"
+                  file="db/data/csv/202504102141_topics.csv"
+                  separator=","
+                  quotchar="&quot;"
+                  encoding="UTF-8"
+                  usePreparedStatements="true">
+            <column name="id" type="NUMERIC"/>
+            <column name="name" type="STRING"/>
+            <column name="description" type="STRING"/>
+            <column name="image_url" type="STRING"/>
+            <column name="order_index" type="NUMERIC"/>
+            <column name="is_active" type="BOOLEAN" defaultValueBoolean="true"/>
+            <column name="created_at" type="NUMERIC"/>
+            <column name="created_by" type="NUMERIC"/>
+            <column name="last_updated_at" type="NUMERIC"/>
+            <column name="last_updated_by" type="NUMERIC"/>
+        </loadData>
+    </changeSet>
+
+    <changeSet id="20250410-003" author="data-initializer">
+        <loadData tableName="word_types"
+                  file="db/data/csv/202504102142_word_types.csv"
+                  separator=","
+                  quotchar="&quot;"
+                  encoding="UTF-8"
+                  usePreparedStatements="true">
+            <column name="id" type="NUMERIC"/>
+            <column name="name" type="STRING"/>
+            <column name="description" type="STRING"/>
+            <column name="created_at" type="NUMERIC"/>
+            <column name="created_by" type="NUMERIC"/>
+        </loadData>
+    </changeSet>
+
+    <changeSet id="20250410-004" author="data-initializer">
+        <loadData tableName="vocabularies"
+                  file="db/data/csv/202504102143_vocabularies.csv"
+                  separator=","
+                  quotchar="&quot;"
+                  encoding="UTF-8"
+                  usePreparedStatements="true">
+            <column name="id" type="NUMERIC"/>
+            <column name="word" type="STRING"/>
+            <column name="pronunciation" type="STRING"/>
+            <column name="image_url" type="STRING"/>
+            <column name="audio_url" type="STRING"/>
+            <column name="notes" type="STRING"/>
+            <column name="public_notes" type="STRING"/>
+            <column name="topic_id" type="NUMERIC"/>
+            <column name="level_id" type="NUMERIC"/>
+            <column name="toeic_score_range" type="STRING"/>
+            <column name="word_ngram" type="STRING"/>
+            <column name="status" type="STRING"/>
+            <column name="created_at" type="NUMERIC"/>
+            <column name="created_by" type="NUMERIC"/>
+            <column name="last_updated_at" type="NUMERIC"/>
+            <column name="last_updated_by" type="NUMERIC"/>
+        </loadData>
+    </changeSet>
+
+    <changeSet id="20250410-005" author="data-initializer">
+        <loadData tableName="vocabulary_meanings"
+                  file="db/data/csv/202504102144_vocabulary_meanings.csv"
+                  separator=","
+                  quotchar="&quot;"
+                  encoding="UTF-8"
+                  usePreparedStatements="true">
+            <column name="id" type="NUMERIC"/>
+            <column name="vocabulary_id" type="NUMERIC"/>
+            <column name="word_type_id" type="NUMERIC"/>
+            <column name="meaning_english" type="STRING"/>
+            <column name="meaning_vietnamese" type="STRING"/>
+            <column name="example" type="STRING"/>
+            <column name="created_at" type="NUMERIC"/>
+            <column name="created_by" type="NUMERIC"/>
+            <column name="last_updated_at" type="NUMERIC"/>
+            <column name="last_updated_by" type="NUMERIC"/>
+        </loadData>
+    </changeSet>
+
+    <changeSet id="20250410-006" author="data-initializer">
+        <loadData tableName="users"
+                  file="db/data/csv/202504102145_users.csv"
+                  separator=","
+                  quotchar="&quot;"
+                  encoding="UTF-8"
+                  usePreparedStatements="true">
+            <column name="id" type="NUMERIC"/>
+            <column name="username" type="STRING"/>
+            <column name="email" type="STRING"/>
+            <column name="password_hash" type="STRING" header="password_hash"/>
+            <column name="full_name" type="STRING" header="full_name"/>
+            <column name="avatar_url" type="STRING" header="avatar_url"/>
+            <column name="role" type="STRING"/>
+            <column name="last_login" type="NUMERIC"/>
+            <column name="is_active" type="BOOLEAN"/>
+            <column name="created_at" type="NUMERIC"/>
+            <column name="last_updated_at" type="NUMERIC"/>
+            <column name="created_by" type="NUMERIC"/>
+            <column name="last_updated_by" type="NUMERIC"/>
+        </loadData>
+    </changeSet>
+
+    <changeSet id="20250803-001" author="quangnv2410">
+        <loadData
+          tableName="roadmaps"
+          file="db/data/csv/202504112205_roadmaps.csv"
+          separator=","
+          quotchar="&quot;"
+          encoding="UTF-8"
+          usePreparedStatements="true">
+
+            <column name="id" type="NUMERIC"/>
+            <column name="title" type="STRING"/>
+            <column name="description" type="STRING"/>
+            <column name="difficulty_level" type="NUMERIC"/>
+            <column name="total_words" type="NUMERIC"/>
+            <column name="estimated_duration_days" type="NUMERIC"/>
+            <column name="category" type="NUMERIC"/>
+            <column name="is_featured" type="BOOLEAN"/>
+            <column name="is_active" type="NUMERIC"/>
+            <column name="created_by" type="NUMERIC"/>
+            <column name="created_at" type="DATETIME"/>
+            <column name="updated_by" type="NUMERIC"/>
+            <column name="updated_at" type="DATETIME"/>
+        </loadData>
+    </changeSet>
+
+    <changeSet id="20250803-002" author="quangnv2410">
+        <loadData
+                tableName="stages"
+                file="db/data/csv/202504112205_stages.csv"
+                separator=","
+                quotchar="&quot;"
+                encoding="UTF-8"
+                usePreparedStatements="true">
+
+            <column name="roadmap_id" type="NUMERIC"/>
+            <column name="stage_number" type="NUMERIC"/>
+            <column name="title" type="STRING"/>
+            <column name="description" type="STRING"/>
+            <column name="word_count" type="NUMERIC"/>
+            <column name="pass_threshold" type="NUMERIC"/>
+            <column name="is_active" type="NUMERIC"/>
+            <column name="created_by" type="NUMERIC"/>
+            <column name="created_at" type="DATETIME"/>
+            <column name="updated_by" type="NUMERIC"/>
+            <column name="updated_at" type="DATETIME"/>
+        </loadData>
+    </changeSet>
+
+    <changeSet id="20250903-0001-lessons-seed" author="quangnv2410">
+        <preConditions onFail="MARK_RAN" onError="HALT">
+            <!-- Ensure table exists before loading -->
+            <tableExists tableName="lessons"/>
+        </preConditions>
+
+        <loadData
+          tableName="lessons"
+          file="db/data/csv/lessons_seed.csv"
+          separator=","
+          quotchar="&quot;"
+          encoding="UTF-8">
+            <column header="stage_id"         type="NUMERIC"/>
+            <column header="lesson_number"    type="NUMERIC"/>
+            <column header="title"            type="STRING"/>
+            <column header="description"      type="STRING"/>
+            <column header="word_count"       type="NUMERIC"/>
+            <column header="flashcard_id"     type="NUMERIC"/>
+            <column header="lesson_type"      type="NUMERIC"/>
+            <column header="is_active"        type="NUMERIC"/>
+            <column header="created_by"       type="NUMERIC"/>
+            <column header="updated_by"       type="NUMERIC"/>
+        </loadData>
+    </changeSet>
+
+</databaseChangeLog>

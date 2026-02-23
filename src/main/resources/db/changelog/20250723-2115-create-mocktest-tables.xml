@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.5.xsd">
+
+    <!-- Create test_sessions table -->
+    <changeSet id="20250723-2115-create-test-sessions" author="tuna">
+        <createTable tableName="test_sessions">
+            <column name="id" type="int" autoIncrement="true">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+            <column name="user_id" type="bigint">
+                <constraints nullable="false"/>
+            </column>
+            <column name="selected_difficulty" type="tinyint">
+                <constraints nullable="false"/>
+            </column>
+            <column name="total_questions" type="int">
+                <constraints nullable="false"/>
+            </column>
+            <column name="questions_selected" type="text">
+                <constraints nullable="false"/>
+            </column>
+            <column name="start_time" type="timestamp"/>
+            <column name="end_time" type="timestamp"/>
+            <column name="status" type="varchar(20)" defaultValue="IN_PROGRESS">
+                <constraints nullable="false"/>
+            </column>
+            <column name="created_at" type="bigint"/>
+            <column name="created_by" type="int"/>
+            <column name="last_updated_at" type="bigint"/>
+            <column name="last_updated_by" type="int"/>
+        </createTable>
+
+        <createIndex tableName="test_sessions" indexName="idx_test_sessions_user_id">
+            <column name="user_id"/>
+        </createIndex>
+        <createIndex tableName="test_sessions" indexName="idx_test_sessions_start_time">
+            <column name="start_time"/>
+        </createIndex>
+        <createIndex tableName="test_sessions" indexName="idx_test_sessions_status">
+            <column name="status"/>
+        </createIndex>
+    </changeSet>
+
+    <!-- Create test_session_answers table -->
+    <changeSet id="20250723-2115-create-test-session-answers" author="tuna">
+        <createTable tableName="test_session_answers">
+            <column name="id" type="int" autoIncrement="true">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+            <column name="test_session_id" type="int">
+                <constraints nullable="false"/>
+            </column>
+            <column name="question_id" type="bigint">
+                <constraints nullable="false"/>
+            </column>
+            <column name="answer_id" type="int"/>
+            <column name="user_answer" type="text"/>
+            <column name="is_correct" type="boolean"/>
+            <column name="answer_time" type="int"/>
+            <column name="question_type" type="varchar(20)">
+                <constraints nullable="false"/>
+            </column>
+            <column name="created_at" type="bigint"/>
+            <column name="created_by" type="int"/>
+            <column name="last_updated_at" type="bigint"/>
+            <column name="last_updated_by" type="int"/>
+        </createTable>
+
+        <createIndex tableName="test_session_answers" indexName="idx_test_session_answers_session_id">
+            <column name="test_session_id"/>
+        </createIndex>
+        <createIndex tableName="test_session_answers" indexName="idx_test_session_answers_question_id">
+            <column name="question_id"/>
+        </createIndex>
+        <createIndex tableName="test_session_answers" indexName="idx_test_session_answers_is_correct">
+            <column name="is_correct"/>
+        </createIndex>
+
+        <addForeignKeyConstraint
+                baseTableName="test_session_answers"
+                baseColumnNames="test_session_id"
+                constraintName="fk_test_session_answers_session_id"
+                referencedTableName="test_sessions"
+                referencedColumnNames="id"
+                onDelete="CASCADE"/>
+    </changeSet>
+
+    <!-- Create question_learning_history table -->
+    <changeSet id="20250723-2115-create-question-learning-history" author="tuna">
+        <createTable tableName="question_learning_history">
+            <column name="id" type="int" autoIncrement="true">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+            <column name="user_id" type="bigint">
+                <constraints nullable="false"/>
+            </column>
+            <column name="question_id" type="int">
+                <constraints nullable="false"/>
+            </column>
+            <column name="status" type="varchar(20)" defaultValue="UNKNOWN">
+                <constraints nullable="false"/>
+            </column>
+            <column name="ease_factor" type="float" defaultValueNumeric="2.5">
+                <constraints nullable="false"/>
+            </column>
+            <column name="interval_days" type="int" defaultValueNumeric="1">
+                <constraints nullable="false"/>
+            </column>
+            <column name="repetitions" type="int" defaultValueNumeric="0">
+                <constraints nullable="false"/>
+            </column>
+            <column name="next_review_date" type="timestamp"/>
+            <column name="last_attempt_date" type="timestamp"/>
+            <column name="created_at" type="bigint"/>
+            <column name="created_by" type="int"/>
+            <column name="last_updated_at" type="bigint"/>
+            <column name="last_updated_by" type="int"/>
+        </createTable>
+
+        <createIndex tableName="question_learning_history" indexName="idx_question_learning_history_user_id">
+            <column name="user_id"/>
+        </createIndex>
+        <createIndex tableName="question_learning_history" indexName="idx_question_learning_history_question_id">
+            <column name="question_id"/>
+        </createIndex>
+        <createIndex tableName="question_learning_history" indexName="idx_question_learning_history_next_review_date">
+            <column name="next_review_date"/>
+        </createIndex>
+
+        <addUniqueConstraint
+                tableName="question_learning_history"
+                columnNames="user_id, question_id"
+                constraintName="uk_user_question_learning_history"/>
+
+        <addForeignKeyConstraint
+                baseTableName="question_learning_history"
+                baseColumnNames="user_id"
+                constraintName="fk_question_learning_history_user_id"
+                referencedTableName="users"
+                referencedColumnNames="id"
+                onDelete="CASCADE"/>
+    </changeSet>
+
+</databaseChangeLog> 

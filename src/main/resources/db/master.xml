@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.5.xsd">
+
+
+    <include file="/changelog/20250402-1001-create-word-types.xml" relativeToChangelogFile="true"/>
+    <include file="/changelog/20250402-1002-create-topics.xml" relativeToChangelogFile="true"/>
+    <include file="/changelog/20250402-1003-create-levels.xml" relativeToChangelogFile="true"/>
+    <include file="/changelog/20250402-1004-create-vocabularies.xml" relativeToChangelogFile="true"/>
+    <include file="/changelog/20250402-1005-create-vocabulary-meanings.xml" relativeToChangelogFile="true"/>
+    <include file="/changelog/20250402-1006-create-examples.xml" relativeToChangelogFile="true"/>
+    <include file="/changelog/20250402-1007-create-synonyms.xml" relativeToChangelogFile="true"/>
+    <include file="/changelog/20250402-1008-create-antonyms.xml" relativeToChangelogFile="true"/>
+    <include file="/changelog/20250402-1009-create-common-structures.xml" relativeToChangelogFile="true"/>
+    <include file="/changelog/20250402-1010-create-related-words.xml" relativeToChangelogFile="true"/>
+    <include file="/changelog/20250402-1011-create-favorite-vocabularies.xml" relativeToChangelogFile="true"/>
+    <include file="/changelog/20250402-1012-create-vocabulary-user-notes.xml" relativeToChangelogFile="true"/>
+    <include file="/changelog/20250402-1013-add-foreign-keys.xml" relativeToChangelogFile="true"/>
+
+    <include file="/changelog/20250402-2225-create-users.xml" relativeToChangelogFile="true"/>
+
+    <include file="/changelog/20250408-0001-create-flashcard-decks.xml" relativeToChangelogFile="true"/>
+    <include file="/changelog/20250408-0002-create-user-flashcard-decks.xml" relativeToChangelogFile="true"/>
+    <include file="/changelog/20250408-0003-create-flashcards.xml" relativeToChangelogFile="true"/>
+    <include file="/changelog/20250408-0004-create-flashcard-settings.xml" relativeToChangelogFile="true"/>
+    <include file="/changelog/20250408-0005-create-flashcard-learning-history.xml" relativeToChangelogFile="true"/>
+    <include file="/changelog/20250408-0006-create-flashcard-sessions.xml" relativeToChangelogFile="true"/>
+    <include file="/changelog/20250408-0007-create-flashcard-session-cards.xml" relativeToChangelogFile="true"/>
+    <include file="/changelog/20250408-0008-create-learning-goals.xml" relativeToChangelogFile="true"/>
+
+    <include file="/changelog/20250508-2010-create-exercises.xml" relativeToChangelogFile="true"/>
+    <include file="/changelog/20250508-2024-create-exercises-types.xml" relativeToChangelogFile="true"/>
+    <include file="/changelog/20250508-2025-create-answers.xml" relativeToChangelogFile="true"/>
+    <include file="/changelog/20250508-2040-create-exercise-results.xml" relativeToChangelogFile="true"/>
+    <include file="/changelog/20250508-2056-create-user_answers.xml" relativeToChangelogFile="true"/>
+    <include file="/changelog/20250508-2104-create-question.xml" relativeToChangelogFile="true"/>
+    <include file="/changelog/20250508-2105-create-exercise-question.xml" relativeToChangelogFile="true"/>
+    <include file="/changelog/20250723-2115-create-mocktest-tables.xml" relativeToChangelogFile="true"/>
+    <include file="/changelog/20250723-2116-add-words-column-to-questions.xml" relativeToChangelogFile="true"/>
+
+    <include file="/changelog/20250118-0001-create-flashcard-error-list.xml" relativeToChangelogFile="true"/>
+    <include file="/changelog/20250118-0002-create-flashcard-review-config.xml" relativeToChangelogFile="true"/>
+
+    <include file="/changelog/20250730-0001-create-roadmaps.xml" relativeToChangelogFile="true"/>
+    <include file="/changelog/20250730-0002-create-stages.xml" relativeToChangelogFile="true"/>
+    <include file="/changelog/20250730-0003-create-lessons.xml" relativeToChangelogFile="true"/>
+    <include file="/changelog/20250730-0004-create-user-roadmap-stages.xml" relativeToChangelogFile="true"/>
+    <include file="/changelog/20250730-0005-create-user-roadmap-lessons.xml" relativeToChangelogFile="true"/>
+
+    <include file="/changelog/20250410-2101-initial-data-v1.xml" relativeToChangelogFile="true"/>
+    <include file="/changelog/20250411-2205-initial-data-v2.xml" relativeToChangelogFile="true"/>
+
+</databaseChangeLog>

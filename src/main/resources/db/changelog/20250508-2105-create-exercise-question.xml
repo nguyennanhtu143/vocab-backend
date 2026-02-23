@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.5.xsd">
+
+    <changeSet id="20250508-2105-create-exercise-question" author="tantm">
+        <createTable tableName="exercise_question">
+            <column name="exercise_id" type="bigint">
+                <constraints nullable="false"/>
+            </column>
+            <column name="question_id" type="int">
+                <constraints nullable="false"/>
+            </column>
+        </createTable>
+
+        <addPrimaryKey tableName="exercise_question" 
+                       columnNames="exercise_id, question_id" 
+                       constraintName="pk_exercise_question"/>
+
+        <createIndex tableName="exercise_question" indexName="idx_exercise_question_exercise_id">
+            <column name="exercise_id"/>
+        </createIndex>
+        
+        <createIndex tableName="exercise_question" indexName="idx_exercise_question_question_id">
+            <column name="question_id"/>
+        </createIndex>
+
+        <addForeignKeyConstraint baseTableName="exercise_question"
+                               baseColumnNames="exercise_id"
+                               constraintName="fk_exercise_question_exercise"
+                               referencedTableName="exercises"
+                               referencedColumnNames="id"/>
+
+        <addForeignKeyConstraint baseTableName="exercise_question"
+                               baseColumnNames="question_id"
+                               constraintName="fk_exercise_question_question"
+                               referencedTableName="questions"
+                               referencedColumnNames="id"/>
+    </changeSet>
+</databaseChangeLog> 

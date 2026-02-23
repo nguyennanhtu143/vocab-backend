@@ -1,0 +1,1371 @@
+"id","vocabulary_id","structure_english","structure_vietnamese","created_at","created_by"
+1,1,watercolour painting,tranh màu nước,1744379862185,-1
+2,1,watercolour technique,kỹ thuật vẽ màu nước,1744379862187,-1
+3,2,push the thumbtack into,đẩy đinh ghim vào,1744379862189,-1
+4,3,textbook example,ví dụ điển hình,1744379862191,-1
+5,3,open the textbook,mở sách giáo khoa,1744379862193,-1
+6,4,test tube experiment,thí nghiệm bằng ống nghiệm,1744380139178,-1
+7,5,measure with a tape,đo bằng thước dây,1744380139180,-1
+8,6,stencil art,nghệ thuật sử dụng khuôn mẫu,1744380139181,-1
+9,7,staple papers,bấm ghim giấy,1744380139182,-1
+10,8,remove staples,tháo ghim,1744380139183,-1
+11,9,draw with a set square,vẽ bằng thước ê-ke,1744380139184,-1
+12,10,stick with Scotch tape,dán bằng băng keo Scotch,1744380139184,-1
+13,11,cut with scissors,cắt bằng kéo,1744380139185,-1
+14,12,measure with a ruler,đo bằng thước kẻ,1744380139186,-1
+15,13,tie a ribbon,thắt ruy băng,1744380139187,-1
+16,14,measure with a protractor,đo bằng thước đo góc,1744380139187,-1
+17,15,stick a Post-it note,dán giấy Post-it,1744380139188,-1
+18,16,pin up,ghim lên,1744380139188,-1
+19,17,sharpen a pencil,gọt bút chì,1744380139188,-1
+20,18,sharpen with a pencil sharpener,gọt bằng gọt bút chì,1744380139189,-1
+21,19,store in a pencil case,cất trong hộp bút chì,1744380139189,-1
+22,20,write with a pen,viết bằng bút mực,1744380139190,-1
+23,21,write on paper,viết trên giấy,1744380139190,-1
+24,22,fasten with a paper fastener,kẹp bằng kẹp giấy,1744380139191,-1
+25,23,clip with a paper clip,kẹp bằng kẹp giấy,1744380139191,-1
+26,24,mix on a palette,trộn trên bảng màu,1744380139192,-1
+27,25,apply paint,sơn màu,1744380139193,-1
+28,26,paint with a paintbrush,vẽ bằng cọ,1744380139194,-1
+29,27,write in a notebook,ghi vào sổ tay,1744380139195,-1
+30,28,read a map,đọc bản đồ,1744380139195,-1
+31,29,look through a magnifying glass,nhìn qua kính lúp,1744380139196,-1
+32,30,write on an index card,ghi lên thẻ ghi chú,1744380139196,-1
+33,31,highlight with a highlighter,tô đậm bằng bút đánh dấu,1744380139197,-1
+34,32,stick with glue,dán bằng keo,1744380139197,-1
+35,33,study with a globe,học với quả địa cầu,1744380139198,-1
+36,34,study with a flash card,học với thẻ học,1744380139199,-1
+37,35,store in a file holder,cất trong giá đựng hồ sơ,1744380139199,-1
+38,36,store in a file cabinet,cất trong tủ hồ sơ,1744380139200,-1
+39,37,write with a felt pen,viết bằng bút lông,1744380139200,-1
+40,38,erase with a rubber,xóa bằng cục tẩy,1744380139201,-1
+41,39,clean with a duster,lau bằng khăn lau bảng,1744380139201,-1
+42,40,store in a dossier,cất trong hồ sơ,1744380139202,-1
+43,41,look up in a dictionary,tra trong từ điển,1744380139202,-1
+44,42,work at a desk,làm việc tại bàn,1744380139203,-1
+45,43,draw with a crayon,vẽ bằng bút sáp màu,1744380139204,-1
+46,44,work on a computer,làm việc trên máy tính,1744380139204,-1
+47,45,draw with a compass,vẽ bằng compa,1744380139204,-1
+48,46,color with a coloured pencil,tô màu bằng bút chì màu,1744380139205,-1
+49,47,check the clock,xem đồng hồ,1744380139205,-1
+50,48,secure with a clamp,cố định bằng kẹp,1744380139206,-1
+51,49,write with chalk,viết bằng phấn,1744380139207,-1
+52,50,sit on a chair,ngồi trên ghế,1744380139207,-1
+53,51,copy with carbon paper,sao chép bằng giấy than,1744380139208,-1
+54,52,calculate with a calculator,tính toán bằng máy tính,1744380139208,-1
+55,53,store on a bookcase,cất trên giá sách,1744380139209,-1
+56,54,read a book,đọc sách,1744380139209,-1
+57,55,write on a board,viết lên bảng,1744380139210,-1
+58,56,write on a blackboard,viết lên bảng đen,1744380139210,-1
+59,57,store in a binder,cất trong bìa hồ sơ,1744380139211,-1
+60,58,experiment with a beaker,thí nghiệm với cốc thủy tinh,1744380139212,-1
+61,59,write with a ballpoint pen,viết bằng bút bi,1744380139212,-1
+62,60,carry in a bag,mang trong túi,1744380139212,-1
+63,61,carry a backpack,mang balo,1744380139213,-1
+64,62,pour through a funnel,đổ qua phễu,1744380139213,-1
+65,63,buy a pack,mua một gói,1744380139214,-1
+66,64,paint a picture,vẽ một bức tranh,1744380139215,-1
+67,65,stick with paste,dán bằng hồ,1744380139215,-1
+68,66,dig with a pick,đào bằng cuốc chim,1744380139216,-1
+69,67,plant a garden,trồng một khu vườn,1744380139217,-1
+70,68,play a game,chơi một trò chơi,1744380139217,-1
+71,69,point at,chỉ vào,1744380139218,-1
+72,70,pour into,đổ vào,1744380139218,-1
+73,71,pull over,tấp vào lề,1744380139219,-1
+74,72,push forward,đẩy về phía trước,1744380139219,-1
+75,73,rake leaves,cào lá,1744380139220,-1
+76,74,read aloud,đọc to,1744380139220,-1
+77,75,ride a bike,đạp xe,1744380139221,-1
+78,76,row a boat,chèo thuyền,1744380139221,-1
+79,77,run fast,chạy nhanh,1744380139221,-1
+80,78,sail away,giương buồm đi,1744380139222,-1
+81,79,scrub clean,chà sạch,1744380139223,-1
+82,80,see clearly,nhìn rõ,1744380139224,-1
+83,81,set the table,dọn bàn,1744380139224,-1
+84,82,sew clothes,may quần áo,1744380139225,-1
+85,83,shout out,hét lên,1744380139226,-1
+86,84,show off,khoe,1744380139226,-1
+87,85,sing a song,hát một bài hát,1744380139227,-1
+88,86,sit down,ngồi xuống,1744380139227,-1
+89,87,ice skate,trượt băng,1744380139228,-1
+90,88,skip along,nhảy chân sáo,1744380139228,-1
+91,89,sleep well,ngủ ngon,1744380139229,-1
+92,90,slide down,trượt xuống,1744380139229,-1
+93,91,sneeze loudly,hắt hơi to,1744380139230,-1
+94,92,spin around,quay tròn,1744380139230,-1
+95,93,stand up,đứng dậy,1744380139231,-1
+96,94,stop at,dừng lại tại,1744380139231,-1
+97,95,sweep up,quét sạch,1744380139232,-1
+98,96,swim across,bơi qua,1744380139232,-1
+99,201,half and half,nửa này nửa kia,1744380350403,-1
+100,202,customer service,dịch vụ khách hàng,1744380350403,-1
+101,203,cashier desk,quầy thu ngân,1744380350404,-1
+102,204,flight attendant,tiếp viên hàng không,1744380350404,-1
+103,205,store manager,quản lý cửa hàng,1744380350405,-1
+104,206,empty wallet,ví rỗng,1744380350405,-1
+105,207,purse strings,quyền kiểm soát tài chính,1744380350406,-1
+106,208,scale up,mở rộng quy mô,1744380350406,-1
+107,209,over the counter,bán trực tiếp,1744380350406,-1
+108,210,barcode scanner,máy quét mã vạch,1744380350407,-1
+109,211,sales receipt,biên lai bán hàng,1744380350407,-1
+110,212,pay off,trả hết nợ,1744380350407,-1
+111,213,expensive taste,gu thẩm mỹ đắt đỏ,1744380350408,-1
+112,214,cheap and cheerful,rẻ và vui vẻ,1744380350408,-1
+113,215,discount price,giá giảm,1744380350409,-1
+114,216,sell out,bán hết,1744380350409,-1
+115,217,price tag,nhãn giá,1744380350409,-1
+116,218,shopping trolley,xe đẩy mua sắm,1744380350410,-1
+117,219,credit card debt,nợ thẻ tín dụng,1744380350410,-1
+118,220,cash on delivery,thanh toán khi nhận hàng,1744380350411,-1
+119,221,shop around,mua sắm khắp nơi,1744380350411,-1
+120,222,money talks,có tiền là có quyền,1744380350411,-1
+121,223,shopping basket,giỏ mua sắm,1744380350412,-1
+122,224,paper bag,túi giấy,1744380350412,-1
+123,225,buy one get one free,mua một tặng một,1744380350412,-1
+124,226,greengrocer's shop,cửa hàng rau củ,1744380350413,-1
+125,227,housewares section,khu vực đồ gia dụng,1744380350413,-1
+126,228,toy store chain,chuỗi cửa hàng đồ chơi,1744380350413,-1
+127,229,mall shopping,mua sắm ở trung tâm thương mại,1744380350414,-1
+128,230,grocery shopping,mua sắm tạp hóa,1744380350414,-1
+129,231,convenience store chain,chuỗi cửa hàng tiện lợi,1744380350415,-1
+130,232,bargain hunting,săn hàng giá rẻ,1744380350416,-1
+131,233,full refund,hoàn tiền toàn bộ,1744380350417,-1
+132,234,product brochure,tài liệu sản phẩm,1744380350417,-1
+133,235,liquor store license,giấy phép cửa hàng rượu,1744380350418,-1
+134,236,drugstore chain,chuỗi hiệu thuốc,1744380350418,-1
+135,237,candy store treats,kẹo ở cửa hàng,1744380350419,-1
+136,238,gift shop items,hàng hóa cửa hàng quà tặng,1744380350419,-1
+137,239,pet shop supplies,đồ dùng cửa hàng thú cưng,1744380350419,-1
+138,240,shoe shop display,trưng bày cửa hàng giày,1744380350420,-1
+139,241,meat shop counter,quầy cửa hàng thịt,1744380350420,-1
+140,242,florist arrangement,cắm hoa,1744380350420,-1
+141,243,butcher shop,cửa hàng thịt,1744380350421,-1
+142,244,table lamp,đèn bàn,1744380350421,-1
+143,245,fresh pillowcase,vỏ gối mới,1744380350421,-1
+144,246,curtain call,lời chào sân khấu,1744380350422,-1
+145,247,bed and breakfast,nhà nghỉ có bữa sáng,1744380350422,-1
+146,248,rearview mirror,gương chiếu hậu,1744380350422,-1
+147,249,cushion cover,vỏ đệm,1744380350423,-1
+148,250,wardrobe malfunction,sự cố trang phục,1744380350423,-1
+149,251,fitted carpet installation,lắp đặt thảm trải sàn,1744380350424,-1
+150,252,dressing table mirror,gương bàn trang điểm,1744380350424,-1
+151,253,wallpaper design,thiết kế giấy dán tường,1744380350424,-1
+152,254,pillow fight,đánh nhau bằng gối,1744380350425,-1
+153,255,red carpet,thảm đỏ,1744380350425,-1
+154,256,window blind,mành cửa sổ,1744380350425,-1
+155,257,mattress cover,vỏ nệm,1744380350426,-1
+156,258,bedspread design,thiết kế tấm phủ giường,1744380350426,-1
+157,259,blanket fort,pháo đài chăn,1744380350426,-1
+158,260,jewelry box,hộp trang sức,1744380350426,-1
+159,261,alarm clock setting,cài đặt đồng hồ báo thức,1744380350427,-1
+160,262,air conditioner unit,máy điều hòa không khí,1744380350427,-1
+161,263,box spring bed,giường khung lò xo,1744380350427,-1
+162,264,comforter set,bộ chăn bông,1744380350428,-1
+163,265,coat hanger,móc treo áo,1744380350428,-1
+164,266,walk-in closet,tủ quần áo lớn,1744380350428,-1
+165,267,fine-tooth comb,lược răng mịn,1744380350428,-1
+166,268,light switch panel,bảng công tắc đèn,1744380350429,-1
+167,269,chest of drawers storage,tủ ngăn kéo chứa đồ,1744380350429,-1
+168,270,classmate group,nhóm bạn cùng lớp,1744380350430,-1
+169,271,schoolmate bond,tình bạn cùng trường,1744380350430,-1
+170,272,roommate agreement,thỏa thuận bạn cùng phòng,1744380350431,-1
+171,273,soulmate connection,kết nối tri kỷ,1744380350431,-1
+172,274,colleague support,hỗ trợ đồng nghiệp,1744380350431,-1
+173,275,comradeship spirit,tinh thần đồng đội,1744380350432,-1
+174,276,business partner,đối tác kinh doanh,1744380350433,-1
+175,277,business associate,đồng nghiệp kinh doanh,1744380350433,-1
+176,278,best buddy,bạn thân nhất,1744380350434,-1
+177,279,trusted ally,đồng minh đáng tin cậy,1744380350435,-1
+178,280,loyal companion,bạn đồng hành trung thành,1744380350436,-1
+179,281,old pal,bạn cũ,1744380350436,-1
+180,282,lifelong friendship,tình bạn trọn đời,1744380350437,-1
+181,283,close bond,mối quan hệ thân thiết,1744380350437,-1
+182,284,dishwasher safe,an toàn cho máy rửa bát,1744380350438,-1
+183,285,dish drainer tray,khay giá để bát,1744380350439,-1
+184,286,bamboo steamer,nồi hấp tre,1744380350441,-1
+185,287,colander bowl,bát rổ lọc,1744380350442,-1
+186,288,pot lid,nắp nồi,1744380350443,-1
+187,289,blender jar,bình máy xay,1744380350443,-1
+188,290,cooking pot,nồi nấu ăn,1744380350445,-1
+189,291,toaster oven,lò nướng bánh mì,1744380350445,-1
+190,292,kitchen dishtowel,khăn lau bếp,1744380350446,-1
+191,293,refrigerator shelf,kệ tủ lạnh,1744380350446,-1
+192,294,freezer compartment,ngăn đông lạnh,1744380350447,-1
+193,295,kitchen cabinet,tủ bếp,1744380350447,-1
+194,296,microwave safe,an toàn cho lò vi sóng,1744380350447,-1
+195,297,mixing bowl,bát trộn,1744380350448,-1
+196,298,wooden cutting board,thớt gỗ,1744380350448,-1
+197,299,gas stove,bếp ga,1744380350449,-1
+198,300,coffee maker filter,bộ lọc máy pha cà phê,1744380350449,-1
+199,300,brew with a coffee maker,pha bằng máy pha cà phê,1744380870368,-1
+200,301,bake in the oven,nướng trong lò,1744380870368,-1
+201,302,clean with oven cleaner,làm sạch bằng dung dịch tẩy lò nướng,1744380870369,-1
+202,303,store in a jar,cất trong lọ,1744380870369,-1
+203,304,wash in the sink,rửa trong bồn,1744380870369,-1
+204,305,dry on a dish rack,làm khô trên giá bát,1744380870370,-1
+205,306,clean with a sponge,làm sạch bằng miếng bọt biển,1744380870370,-1
+206,307,eat with a chopstick,ăn bằng đũa,1744380870371,-1
+207,308,cook in a pan,nấu trong chảo,1744380870371,-1
+208,309,cook with a cooker,nấu bằng nồi cơm điện,1744380870371,-1
+209,310,drink from a mug,uống từ cốc sứ,1744380870372,-1
+210,311,boil in a kettle,đun trong ấm,1744380870372,-1
+211,312,drink from a glass,uống từ ly,1744380870373,-1
+212,313,pour from a teapot,rót từ ấm trà,1744380870373,-1
+213,314,cook on a grill,nướng trên vỉ,1744380870374,-1
+214,315,serve on a tray,dọn trên khay,1744380870375,-1
+215,316,mix with a whisk,trộn bằng cây đánh trứng,1744380870375,-1
+216,317,cut with a knife,cắt bằng dao,1744380870375,-1
+217,318,eat with a spoon,ăn bằng thìa,1744380870376,-1
+218,319,wear earrings,đeo khuyên tai,1744380870376,-1
+219,320,wear a necklace,đeo dây chuyền,1744380870377,-1
+220,321,wear a bracelet,đeo vòng tay,1744380870377,-1
+221,322,pin a brooch,ghim trâm,1744380870378,-1
+222,323,use a hair clip,dùng kẹp tóc,1744380870378,-1
+223,324,wear a wedding ring,đeo nhẫn cưới,1744380870379,-1
+224,325,visit a jeweler,đến gặp thợ kim hoàn,1744380870379,-1
+225,326,shop at a jewelry store,mua sắm tại cửa hàng trang sức,1744380870380,-1
+226,327,wear an anklet,đeo vòng chân,1744380870380,-1
+227,328,noble appearance,vẻ ngoài cao quý,1744380870380,-1
+228,329,luxurious design,thiết kế sang trọng,1744380870381,-1
+229,330,modern style,phong cách hiện đại,1744380870382,-1
+230,331,suitable for,phù hợp với,1744380870382,-1
+231,332,twinkle brightly,lấp lánh rực rỡ,1744380870383,-1
+232,333,string beads,xâu hạt cườm,1744380870383,-1
+233,334,use a hair tie,dùng dây buộc tóc,1744380870384,-1
+234,335,carry a pocket watch,mang đồng hồ bỏ túi,1744380870384,-1
+235,336,wear a tiepin,đeo ghim cà vạt,1744380870384,-1
+236,337,set with a precious stone,đính đá quý,1744380870385,-1
+237,338,buy land,mua đất,1744380870385,-1
+238,339,pollute the environment,gây ô nhiễm môi trường,1744380870386,-1
+239,340,decompose naturally,phân hủy tự nhiên,1744380870386,-1
+240,341,maintain balance,duy trì sự cân bằng,1744380870387,-1
+241,342,fight climate change,chống biến đổi khí hậu,1744380870387,-1
+242,343,address global warming,giải quyết nóng lên toàn cầu,1744380870388,-1
+243,344,clean up an oil slick,làm sạch váng dầu,1744380870389,-1
+244,345,protect the ozone layer,bảo vệ tầng ozone,1744380870389,-1
+245,346,preserve biodiversity,bảo tồn đa dạng sinh học,1744380870390,-1
+246,347,study ecology,nghiên cứu sinh thái học,1744380870390,-1
+247,348,access clean water,tiếp cận nước sạch,1744380870391,-1
+248,349,breathe fresh air,hít thở không khí trong lành,1744380870392,-1
+249,350,protect the forest,bảo vệ rừng,1744380870392,-1
+250,351,study flora,nghiên cứu hệ thực vật,1744380870393,-1
+251,352,discover a creature,phát hiện một sinh vật,1744380870393,-1
+252,353,study insects,nghiên cứu côn trùng,1744380870393,-1
+253,354,support reproduction,hỗ trợ sinh sản,1744380870394,-1
+254,355,protect wildlife,bảo vệ động vật hoang dã,1744380870394,-1
+255,356,treat sewage,xử lý nước thải,1744380870395,-1
+256,357,study fauna,nghiên cứu hệ động vật,1744380870395,-1
+257,358,hang drapes,treo rèm,1744380870396,-1
+258,359,place a cushion,đặt đệm,1744380870396,-1
+259,360,sit on a sofa,ngồi trên ghế sofa,1744380870397,-1
+260,361,place a rug,đặt tấm thảm,1744380870397,-1
+261,362,hold the banister,nắm tay vịn,1744380870398,-1
+262,363,arrange on a bookcase,sắp xếp trên giá sách,1744380870398,-1
+263,364,paint the ceiling,sơn trần nhà,1744380870399,-1
+264,365,check the clock,xem đồng hồ,1744380870399,-1
+265,366,work at a desk,làm việc tại bàn,1744380870399,-1
+266,367,hang a frame,treo khung,1744380870400,-1
+267,368,use a lampshade,dùng chụp đèn,1744380870400,-1
+268,369,decorate a mantelpiece,trang trí bệ lò sưởi,1744380870400,-1
+269,370,hang a painting,treo bức tranh,1744380870400,-1
+270,371,use a remote control,dùng điều khiển từ xa,1744380870400,-1
+271,372,connect a speaker,kết nối loa,1744380870401,-1
+272,373,climb a step,leo bậc thang,1744380870401,-1
+273,374,play a stereo system,chơi hệ thống âm thanh nổi,1744380870401,-1
+274,375,turn on the stereo,bật dàn âm thanh,1744380870402,-1
+275,376,watch television,xem tivi,1744380870403,-1
+276,377,fill a vase,cắm bình hoa,1744380870411,-1
+277,378,decorate a wall unit,trang trí tủ tường,1744380870422,-1
+278,379,turn on a lamp,bật đèn,1744380870427,-1
+279,380,check the calendar,xem lịch,1744380870428,-1
+280,381,turn on a fan,bật quạt,1744380870430,-1
+281,382,sit on a chair,ngồi trên ghế,1744380870431,-1
+282,383,sit on a stool,ngồi trên ghế đẩu,1744380870431,-1
+283,384,empty an ashtray,dọn gạt tàn,1744380870432,-1
+284,385,fill a bookshelf,đặt sách lên giá,1744380870432,-1
+285,386,replace a fuse,thay cầu chì,1744380870432,-1
+286,387,flip a switch,bật công tắc,1744380870433,-1
+287,388,lounge on a couch,nằm dài trên ghế dài,1744380870434,-1
+288,389,draw a curtain,kéo rèm,1744380870434,-1
+289,390,consult a radiologist,tư vấn với bác sĩ X-quang,1744380870435,-1
+290,391,go to the emergency room,đến phòng cấp cứu,1744380870435,-1
+291,392,visit an obstetrician,khám bác sĩ sản khoa,1744380870436,-1
+292,393,prepare the operating room,chuẩn bị phòng mổ,1744380870437,-1
+293,394,use a needle,dùng kim,1744380870437,-1
+294,395,work in a laboratory,làm việc trong phòng thí nghiệm,1744380949583,-1
+295,396,visit a pharmacy,đến hiệu thuốc,1744380949583,-1
+296,397,lie on a hospital bed,nằm trên giường bệnh viện,1744380949583,-1
+297,398,press a call button,nhấn nút gọi,1744380949584,-1
+298,399,see a doctor,gặp bác sĩ,1744380949584,-1
+299,400,call a nurse,gọi y tá,1744380949584,-1
+300,101,throw a party,tổ chức tiệc,1744380981439,-1
+301,501,give someone a round of applause,dành cho ai đó một tràng pháo tay,1744381050922,-1
+302,502,perform an operation,thực hiện một ca phẫu thuật,1744381050922,-1
+303,503,exhibit symptoms,biểu hiện triệu chứng,1744381050923,-1
+304,505,a comedy of errors,một chuỗi sai lầm комичный,1744381050923,-1
+305,508,go to the pub quiz,đi chơi đố vui ở quán rượu,1744381050924,-1
+306,510,travel light,đi du lịch gọn nhẹ,1744381050924,-1
+307,512,go on vacation,đi nghỉ mát,1744381050924,-1
+308,513,catch a flight,bắt chuyến bay,1744381050925,-1
+309,514,maiden voyage,chuyến đi đầu tiên (của tàu),1744381050925,-1
+310,515,take it easy and relax,cứ thoải mái và thư giãn đi,1744381050926,-1
+311,516,cancel an order,hủy đơn hàng,1744381050926,-1
+312,518,a small souvenir,một món quà lưu niệm nhỏ,1744381050926,-1
+313,520,embark on a journey,bắt đầu một hành trình,1744381050926,-1
+314,522,plan a route,lên kế hoạch cho một lộ trình,1744381050927,-1
+315,523,take a trip,đi một chuyến đi,1744381050927,-1
+316,525,carry-on luggage,hành lý xách tay,1744381050927,-1
+317,526,tourist trap,điểm du lịch đắt đỏ và không đáng,1744381050928,-1
+318,527,book a ticket,đặt vé,1744381050928,-1
+319,528,eager to please,háo hức làm hài lòng,1744381050928,-1
+320,530,go on a safari,đi săn thú hoang dã,1744381050928,-1
+321,532,once in a blue moon,rất hiếm khi,1744381050929,-1
+322,533,have your cake and eat it too,muốn cả chì lẫn chài,1744381050929,-1
+323,534,toy with an idea,nghĩ vu vơ về một ý tưởng,1744381050929,-1
+324,535,put on a brave face/mask,cố tỏ ra mạnh mẽ/bình tĩnh,1744381050930,-1
+325,539,perform a task,thực hiện một nhiệm vụ,1744381050930,-1
+326,540,celebrate an anniversary,kỷ niệm một ngày lễ,1744381050930,-1
+327,542,rabbit food,đồ ăn cho thỏ (rau củ),1744381050931,-1
+328,543,play sports,chơi thể thao,1744381050931,-1
+329,544,go skiing,đi trượt tuyết,1744381050931,-1
+330,545,go ice skating,đi trượt băng,1744381050932,-1
+331,547,go for a run,đi chạy bộ,1744381050932,-1
+332,548,go for a walk,đi dạo,1744381050932,-1
+333,550,sparring in boxing,tập luyện đối kháng trong quyền anh,1744381050933,-1
+334,551,go for a swim,đi bơi,1744381050933,-1
+335,552,play football,chơi bóng đá,1744381050933,-1
+336,553,play basketball,chơi bóng rổ,1744381050933,-1
+337,554,play badminton,chơi cầu lông,1744381050934,-1
+338,555,play tennis,chơi quần vợt,1744381050934,-1
+339,556,play table tennis,chơi bóng bàn,1744381050934,-1
+340,557,play baseball,chơi bóng chày,1744381050934,-1
+341,558,go cycling,đi xe đạp,1744381050934,-1
+342,559,play golf,chơi golf,1744381050935,-1
+343,561,play water polo,chơi bóng nước,1744381050935,-1
+344,562,practice archery,tập bắn cung,1744381050935,-1
+345,563,do weightlifting,tập cử tạ,1744381050935,-1
+346,564,watch wrestling,xem đấu vật,1744381050936,-1
+347,565,go bowling,đi chơi bowling,1744381050936,-1
+348,566,play lacrosse,chơi bóng vợt,1744381050936,-1
+349,567,play hockey,chơi khúc côn cầu,1744381050936,-1
+350,569,throw a dart,ném một mũi phi tiêu,1744381050937,-1
+351,572,host a party,tổ chức một bữa tiệc,1744381050937,-1
+352,575,captain of industry,ông trùm công nghiệp,1744381050938,-1
+353,577,it takes a village to raise a child,cần cả cộng đồng để nuôi dạy một đứa trẻ,1744381050938,-1
+354,578,a walk in the countryside,một cuộc đi bộ ở vùng quê,1744381050938,-1
+355,581,as well as,cũng như,1744381050939,-1
+356,583,a level playing field,một sân chơi bình đẳng,1744381050939,-1
+357,585,go with the flow (of the river),thuận theo dòng chảy,1744381050939,-1
+358,588,buy the farm,chết (trong chiến tranh hoặc tai nạn),1744381050940,-1
+359,591,miss the boat,bỏ lỡ cơ hội,1744381050940,-1
+360,592,a peaceful solution,một giải pháp hòa bình,1744381050940,-1
+361,594,over the hill,"hết thời, già rồi",1744381050941,-1
+362,595,can't see the forest for the trees,chỉ nhìn thấy cái nhỏ mà không thấy cái lớn,1744381050941,-1
+363,596,move mountains,vượt qua mọi khó khăn,1744381050942,-1
+364,597,any port in a storm,chọn giải pháp tạm thời trong lúc khó khăn,1744381050942,-1
+365,599,a drop in the ocean/sea,một giọt nước trong biển cả,1744381050943,-1
+366,600,bury your head in the sand,tránh né sự thật,1744381050943,-1
+367,406,calcium deficiency,thiếu hụt canxi,1744381093860,-1
+368,412,in a rush,vội vã,1744381093860,-1
+369,413,treat a condition,điều trị một tình trạng,1744381093861,-1
+370,414,in critical condition,trong tình trạng nguy kịch,1744381093861,-1
+371,415,make a full recovery,hồi phục hoàn toàn,1744381093861,-1
+372,416,suffer from,bị mắc phải,1744381093861,-1
+373,419,catch a cold,bị cảm lạnh,1744381093862,-1
+374,424,open a file,mở một tệp,1744381093862,-1
+375,425,close a window,đóng một cửa sổ,1744381093862,-1
+376,426,delete a file,xóa một tệp,1744381093863,-1
+377,427,insert text,chèn văn bản,1744381093863,-1
+378,428,merge files,gộp tệp,1744381093863,-1
+379,436,save a file,lưu một tệp,1744381093863,-1
+380,437,select all,chọn tất cả,1744381093864,-1
+381,438,copy and paste,sao chép và dán,1744381093864,-1
+382,444,low battery,pin yếu,1744381093865,-1
+383,445,double click,nhấp đúp,1744381093865,-1
+384,455,search for,tìm kiếm,1744381093865,-1
+385,458,home cooking,nấu ăn tại nhà,1744381093865,-1
+386,462,throw out garbage,vứt rác,1744381093866,-1
+387,464,spring cleaning,dọn dẹp tổng quát,1744381093866,-1
+388,485,shop around,mua sắm khắp nơi,1744381093866,-1
+389,494,put on a play,dàn dựng một vở kịch,1744381093866,-1
+390,498,set the scene,tạo bối cảnh,1744381093866,-1
+391,701,type 1 diabetes,tiểu đường tuýp 1,1744381445422,-1
+392,701,type 2 diabetes,tiểu đường tuýp 2,1744381445423,-1
+393,702,fight cancer,chiến đấu với ung thư,1744381445423,-1
+394,705,suffer from depression,mắc chứng trầm cảm,1744381445424,-1
+395,734,couch potato,"người lười biếng, chỉ thích xem TV",1744381445424,-1
+396,738,a second chance,một cơ hội thứ hai,1744381445427,-1
+397,739,just a minute,chờ một chút,1744381445428,-1
+398,740,hour after hour,hết giờ này đến giờ khác,1744381445430,-1
+399,741,a week ago,một tuần trước,1744381445432,-1
+400,744,have a good weekend,chúc cuối tuần vui vẻ,1744381445432,-1
+401,745,month after month,tháng này qua tháng khác,1744381445435,-1
+402,746,year after year,năm này qua năm khác,1744381445439,-1
+403,748,in the morning,vào buổi sáng,1744381445440,-1
+404,749,good afternoon,chào buổi chiều,1744381445441,-1
+405,750,in the evening,vào buổi tối,1744381445442,-1
+406,751,the stroke of midnight,thời khắc nửa đêm,1744381445443,-1
+407,754,on the road,trên đường,1744381445453,-1
+408,755,traffic jam,ùn tắc giao thông,1744381445466,-1
+409,774,have an accident,gặp tai nạn,1744381445467,-1
+410,604,harvest season,mùa thu hoạch,1744381526164,-1
+411,606,rural area,khu vực nông thôn,1744381526164,-1
+412,610,room with a view,phòng có tầm nhìn,1744381526165,-1
+413,612,exchange vows,trao đổi lời thề,1744381526165,-1
+414,616,throw a party,tổ chức tiệc,1744381526165,-1
+415,617,wedding ceremony,lễ cưới,1744381526166,-1
+416,622,get married,kết hôn,1744381526166,-1
+417,625,wedding ring,nhẫn cưới,1744381526166,-1
+418,636,get engaged,đính hôn,1744381526167,-1
+419,650,fasten your seatbelt,thắt dây an toàn,1744381526167,-1
+420,657,run a fever,bị sốt,1744381526167,-1
+421,658,persistent cough,ho dai dẳng,1744381526167,-1
+422,663,splitting headache,đau đầu dữ dội,1744381526167,-1
+423,901,become famous,trở nên nổi tiếng,1744381747338,-1
+424,902,a comedy of errors,một chuỗi những sai lầm ngớ ngẩn,1744381747339,-1
+425,903,capture the audience's attention,thu hút sự chú ý của khán giả,1744381747339,-1
+426,904,attend a film festival,tham dự một liên hoan phim,1744381747340,-1
+427,905,release a trailer,phát hành đoạn giới thiệu,1744381747341,-1
+428,906,meet a movie star,gặp gỡ một ngôi sao điện ảnh,1744381747341,-1
+429,907,download the soundtrack,tải xuống nhạc phim,1744381747342,-1
+430,908,a cartoon series,một loạt phim hoạt hình,1744381747343,-1
+431,909,a historical drama,một bộ phim chính kịch lịch sử,1744381747344,-1
+432,910,a high-octane action film,một bộ phim hành động nghẹt thở,1744381747345,-1
+433,911,a celebrity endorsement,sự chứng thực của người nổi tiếng,1744381747345,-1
+434,912,write a script,viết một kịch bản,1744381747347,-1
+435,913,a live theater performance,một buổi biểu diễn sân khấu trực tiếp,1744381747348,-1
+436,914,a leading actor,một diễn viên chính,1744381747349,-1
+437,915,a supporting actress,một nữ diễn viên phụ,1744381747349,-1
+438,916,a film director,một đạo diễn phim,1744381747350,-1
+439,917,a romantic getaway,một chuyến đi nghỉ lãng mạn,1744381747351,-1
+440,918,watch a silent film,xem một bộ phim câm,1744381747352,-1
+441,919,book movie tickets online,đặt vé xem phim trực tuyến,1744381747354,-1
+442,920,a football stadium,một sân vận động bóng đá,1744381747354,-1
+443,921,take a stand against something,đứng lên chống lại điều gì đó,1744381747355,-1
+444,922,the home pitch,sân nhà,1744381747356,-1
+445,923,along the touchline,dọc theo đường biên dọc,1744381747357,-1
+446,924,award a penalty in the penalty area,cho hưởng một quả phạt đền trong khu vực phạt đền,1744381747357,-1
+447,925,score a goal,ghi một bàn thắng,1744381747358,-1
+448,926,take a penalty,thực hiện một quả phạt đền,1744381747359,-1
+449,927,win a corner kick,giành được một quả phạt góc,1744381747359,-1
+450,928,take a free kick,thực hiện một quả đá phạt,1744381747360,-1
+451,929,award an indirect free kick,cho hưởng một quả đá phạt gián tiếp,1744381747361,-1
+452,930,the kick off is at 3 pm,trận đấu bắt đầu lúc 3 giờ chiều,1744381747361,-1
+453,931,be offside,bị việt vị,1744381747362,-1
+454,932,near the corner flag,gần cột cờ góc,1744381747363,-1
+455,933,make a bet,đặt cược,1744381747365,-1
+456,934,be on the bench,ngồi trên băng ghế dự bị,1744381747366,-1
+457,935,commit a foul,phạm lỗi,1744381747367,-1
+458,936,on the goal line,trên vạch vôi,1744381747368,-1
+459,937,shoot from outside the box,sút từ ngoài vòng cấm,1744381747369,-1
+460,938,the team's goalkeeper,thủ môn của đội,1744381747369,-1
+461,939,a central defender,một hậu vệ trung tâm,1744381747370,-1
+462,940,a solid centre back pairing,một cặp trung vệ vững chắc,1744381747371,-1
+463,941,a box-to-box midfielder,một tiền vệ con thoi,1744381747373,-1
+464,942,a creative attacking midfielder,một tiền vệ tấn công sáng tạo,1744381747374,-1
+465,943,a left winger,một cầu thủ chạy cánh trái,1744381747375,-1
+466,944,the head referee,trọng tài chính,1744381747377,-1
+467,945,a sports commentator,một bình luận viên thể thao,1744381747378,-1
+468,946,a loyal supporter,một người ủng hộ trung thành,1744381747380,-1
+469,947,the head linesman,trợ lý trọng tài chính,1744381747381,-1
+470,948,football hooligans,những kẻ côn đồ bóng đá,1744381747382,-1
+471,949,show a red card,rút thẻ đỏ,1744381747383,-1
+472,950,receive a yellow card,nhận một thẻ vàng,1744381747385,-1
+473,951,the head coach,huấn luyện viên trưởng,1744381747387,-1
+474,952,train with the reserve team,tập luyện với đội dự bị,1744381747388,-1
+475,953,issue a caution,đưa ra một cảnh cáo,1744381747389,-1
+476,954,test positive for stimulants,cho kết quả dương tính với chất kích thích,1744381747390,-1
+477,955,develop a strategy,phát triển một chiến lược,1744381747392,-1
+478,956,a key striker,một tiền đạo chủ chốt,1744381747393,-1
+479,957,winter wonderland,xứ sở thần tiên mùa đông,1744381747394,-1
+480,958,burn the candle at both ends,làm việc quá sức,1744381747395,-1
+481,959,a blanket of snow,một lớp tuyết phủ dày,1744381747397,-1
+482,960,get the sack,bị sa thải,1744381747399,-1
+483,961,play a card,đánh một quân bài,1744381747400,-1
+484,962,a cozy fireplace,một lò sưởi ấm cúng,1744381747401,-1
+485,963,sweep the chimney,quét ống khói,1744381747403,-1
+486,964,a thoughtful gift,một món quà ý nghĩa,1744381747404,-1
+487,965,Merry Christmas,Chúc mừng Giáng sinh,1744381747405,-1
+488,966,Christmas ornaments,đồ trang trí Giáng sinh,1744381747407,-1
+489,967,a Christmas pine tree,một cây thông Noel,1744381747415,-1
+490,968,go sledding,đi trượt tuyết bằng xe trượt tuyết,1744381747417,-1
+491,969,wedding bells,tiếng chuông đám cưới,1744381747421,-1
+492,970,a flurry of snowflakes,một trận mưa tuyết nhẹ,1744381747423,-1
+493,971,a festive wreath,một vòng hoa lễ hội,1744381747424,-1
+494,972,a knitted scarf,một chiếc khăn len đan,1744381747427,-1
+495,973,put up the Christmas tree,dựng cây thông Noel,1744381747429,-1
+496,974,write a Christmas card,viết một tấm thiệp Giáng sinh,1744381747433,-1
+497,975,ground beef,thịt bò xay,1744381747435,-1
+498,976,pork chops,sườn lợn,1744381747438,-1
+499,977,streaky bacon,thịt xông khói có mỡ và nạc,1744381747440,-1
+500,978,smoked ham,giăm bông hun khói,1744381747444,-1
+501,979,Greek yoghurt,sữa chua Hy Lạp,1744381747446,-1
+502,980,a slice of pie,một miếng bánh,1744381747447,-1
+503,981,a slice of bread,một lát bánh mì,1744381747449,-1
+504,982,a piece of cake,một miếng bánh,1744381747450,-1
+505,983,potato chips,khoai tây chiên giòn,1744381747451,-1
+506,984,a packet of biscuits,một gói bánh quy,1744381747452,-1
+507,985,instant noodles,mì ăn liền,1744381747454,-1
+508,986,a pat of butter,một miếng bơ nhỏ,1744381747455,-1
+509,987,black olives,ô liu đen,1744381747456,-1
+510,988,soy milk,sữa đậu nành,1744381747457,-1
+511,989,all-purpose flour,bột mì đa dụng,1744381747460,-1
+512,990,pack a lunch,chuẩn bị bữa trưa mang theo,1744381747461,-1
+513,991,mint chocolate,sô cô la bạc hà,1744381747462,-1
+514,992,vanilla ice cream,kem vani,1744381747464,-1
+515,993,hard candy,kẹo cứng,1744381747466,-1
+516,994,buttered popcorn,bỏng ngô bơ,1744381747467,-1
+517,995,grab a snack,ăn nhanh một món ăn nhẹ,1744381747468,-1
+518,996,throw a barbecue,tổ chức tiệc nướng,1744381747468,-1
+519,997,a fast food chain,một chuỗi cửa hàng thức ăn nhanh,1744381747469,-1
+520,998,cut down on junk food,cắt giảm đồ ăn vặt,1744381747470,-1
+521,999,a frozen food aisle,một lối đi bán đồ đông lạnh,1744381747471,-1
+522,1000,a health food store,một cửa hàng thực phẩm tốt cho sức khỏe,1744381747472,-1
+523,801,use a jack,dùng kích nâng,1744381960216,-1
+524,802,fix a flat tire,sửa lốp xẹp,1744381960219,-1
+525,803,repair a puncture,vá lỗ thủng,1744381960223,-1
+526,804,get angry,nổi giận,1744381960227,-1
+527,805,feel sleepy,cảm thấy buồn ngủ,1744381960231,-1
+528,806,be surprised at,ngạc nhiên về,1744381960234,-1
+529,807,feel grateful for,biết ơn vì,1744381960237,-1
+530,808,be scared of,sợ,1744381960239,-1
+531,809,feel embarrassed about,xấu hổ về,1744381960241,-1
+532,810,be confused about,bối rối về,1744381960243,-1
+533,811,feel sad about,buồn về,1744381960245,-1
+534,812,feel hungry,cảm thấy đói,1744381960247,-1
+535,813,feel full,cảm thấy no,1744381960249,-1
+536,814,be happy with,vui với,1744381960250,-1
+537,815,be jealous of,ghen tị với,1744381960252,-1
+538,816,feel nervous about,lo lắng về,1744381960253,-1
+539,817,feel thirsty,cảm thấy khát,1744381960255,-1
+540,818,feel comfortable,cảm thấy thoải mái,1744381960257,-1
+541,819,feel tense,cảm thấy căng thẳng,1744381960258,-1
+542,820,feel tired,cảm thấy mệt,1744381960259,-1
+543,821,get bored,cảm thấy chán,1744381960261,-1
+544,822,be reliable,đáng tin cậy,1744381960265,-1
+545,823,be rude to,thô lỗ với,1744381960266,-1
+546,824,be selfish,ích kỷ,1744381960270,-1
+547,825,be sensitive to,nhạy cảm với,1744381960272,-1
+548,826,be stubborn,bướng bỉnh,1744381960273,-1
+549,827,be patient with,kiên nhẫn với,1744381960274,-1
+550,828,be humorous,hài hước,1744381960276,-1
+551,829,be sincere,chân thành,1744381960278,-1
+552,830,be generous with,hào phóng với,1744381960279,-1
+553,831,be honest about,trung thực về,1744381960280,-1
+554,832,be kind to,tử tế với,1744381960282,-1
+555,833,be loyal to,trung thành với,1744381960284,-1
+556,834,be modest about,khiêm tốn về,1744381960285,-1
+557,835,be nasty to,khó chịu với,1744381960287,-1
+558,836,be shy around,ngại ngùng với,1744381960288,-1
+559,837,be sociable,hòa đồng,1744381960290,-1
+560,838,be reserved,kín đáo,1744381960291,-1
+561,839,be confident in,tự tin về,1744381960293,-1
+562,840,be pleasant,dễ chịu,1744381960294,-1
+563,841,be clever at,thông minh trong,1744381960295,-1
+564,842,be thoughtful,chu đáo,1744381960297,-1
+565,843,be proud of,tự hào về,1744381960298,-1
+566,844,be lazy,lười biếng,1744381960300,-1
+567,845,be crazy about,mê,1744381960301,-1
+568,846,feel silly,cảm thấy ngớ ngẩn,1744381960303,-1
+569,847,be bossy,hống hách,1744381960304,-1
+570,848,spread gossip,lan truyền chuyện phiếm,1744381960305,-1
+571,849,be an extrovert,hướng ngoại,1744381960307,-1
+572,850,be a coward,nhát gan,1744381960309,-1
+573,851,be a big-head,tự cao,1744381960310,-1
+574,852,be a snob,kiêu căng,1744381960311,-1
+575,853,be a liar,nói dối,1744381960313,-1
+576,854,be ambitious,tham vọng,1744381960314,-1
+577,855,be an introvert,hướng nội,1744381960315,-1
+578,856,be stingy,keo kiệt,1744381960317,-1
+579,857,be arrogant,kiêu ngạo,1744381960319,-1
+580,858,be vain,tự phụ,1744381960320,-1
+581,859,be absent-minded,đãng trí,1744381960322,-1
+582,860,be hostile toward,thù địch với,1744381960323,-1
+583,861,drink juice,uống nước ép,1744381960327,-1
+584,862,make lemonade,làm nước chanh,1744381960328,-1
+585,863,drink beer,uống bia,1744381960330,-1
+586,864,drink soda,uống soda,1744381960331,-1
+587,865,drink cider,uống rượu táo,1744381960333,-1
+588,866,mix rum,pha rượu rum,1744381960334,-1
+589,867,drink ginger ale,uống nước gừng,1744381960336,-1
+590,868,toast with champagne,nâng ly sâm panh,1744381960337,-1
+591,869,taste bitter,có vị đắng,1744381960339,-1
+592,870,use malt,dùng mạch nha,1744381960341,-1
+593,871,grow barley,trồng lúa mạch,1744381960343,-1
+594,872,visit a distillery,thăm nhà máy chưng cất,1744381960344,-1
+595,873,drink coffee,uống cà phê,1744381960346,-1
+596,874,drink milk,uống sữa,1744381960347,-1
+597,875,drink tea,uống trà,1744381960349,-1
+598,876,drink red wine,uống rượu vang đỏ,1744381960350,-1
+599,877,choose non-alcoholic,chọn không cồn,1744381960352,-1
+600,878,use full-cream,dùng nguyên kem,1744381960353,-1
+601,879,drink herbal tea,uống trà thảo mộc,1744381960355,-1
+602,880,drink mineral water,uống nước khoáng,1744381960357,-1
+603,881,grow lotus,trồng sen,1744381960358,-1
+604,882,pick a lily,hái hoa huệ,1744381960359,-1
+605,883,grow poppies,trồng hoa anh túc,1744381960361,-1
+606,884,plant bougainvillea,trồng hoa giấy,1744381960363,-1
+607,885,pick a gerbera,hái hoa đồng tiền,1744381960364,-1
+608,886,grow tuberose,trồng hoa huệ tây,1744381960366,-1
+609,887,display apricot blossoms,trưng hoa mai,1744381960368,-1
+610,888,plant dahlias,trồng hoa thược dược,1744381960370,-1
+611,889,grow jasmine,trồng hoa nhài,1744381960371,-1
+612,890,plant sunflowers,trồng hoa hướng dương,1744381960373,-1
+613,891,grow marigolds,trồng hoa cúc vạn thọ,1744381960374,-1
+614,892,grow orchids,trồng hoa lan,1744381960375,-1
+615,893,give a rose,tặng hoa hồng,1744381960377,-1
+616,894,pick carnations,hái hoa cẩm chướng,1744381960378,-1
+617,895,admire cherry blossoms,ngắm hoa anh đào,1744381960382,-1
+618,896,display poinsettias,trưng hoa trạng nguyên,1744381960384,-1
+619,897,plant flamboyant trees,trồng cây phượng vĩ,1744381960385,-1
+620,898,grow hibiscus,trồng hoa dâm bụt,1744381960387,-1
+621,899,display peach blossoms,trưng hoa đào,1744381960388,-1
+622,901,read a book,đọc sách,1744381960390,-1
+623,1002,add flavor,thêm hương vị,1744382101721,-1
+624,1005,sour milk,sữa chua,1744382101722,-1
+625,1009,full of,đầy,1744382101723,-1
+626,1013,music to my ears,điều tôi rất vui khi nghe,1744382101724,-1
+627,1014,band member,thành viên ban nhạc,1744382101725,-1
+628,1016,take note of,lưu ý,1744382101725,-1
+629,1022,dance the night away,nhảy suốt đêm,1744382101726,-1
+630,1023,listen to,nghe,1744382101727,-1
+631,1024,volume control,nút điều chỉnh âm lượng,1744382101728,-1
+632,1025,write a song,viết một bài hát,1744382101729,-1
+633,1026,sing along,hát theo,1744382101730,-1
+634,1027,piano lesson,bài học piano,1744382101731,-1
+635,1028,guitar solo,độc tấu guitar,1744382101732,-1
+636,1029,musical instrument,nhạc cụ,1744382101732,-1
+637,1032,string instrument,nhạc cụ dây,1744382101733,-1
+638,1038,have a voice,có tiếng nói,1744382101734,-1
+639,1051,go on a date,đi hẹn hò,1744382101735,-1
+640,1052,get engaged,đính hôn,1744382101736,-1
+641,1053,wedding ring,nhẫn cưới,1744382101737,-1
+642,1055,sweet dreams,chúc ngủ ngon,1744382101738,-1
+643,1056,leave someone alone,để ai đó yên,1744382101739,-1
+644,1057,a married couple,một cặp vợ chồng,1744382101740,-1
+645,1061,blow a kiss,hôn gió,1744382101751,-1
+646,1062,break someone's heart,làm tan vỡ trái tim ai đó,1744382101753,-1
+647,1063,give someone a hug,ôm ai đó,1744382101754,-1
+648,1065,chocolate cake,bánh sô cô la,1744382101755,-1
+649,1066,wedding day,ngày cưới,1744382101756,-1
+650,1070,book a table at a restaurant,đặt bàn ở nhà hàng,1744382101757,-1
+651,1073,wine glass,ly rượu vang,1744382101758,-1
+652,1075,have a drink,uống một chút,1744382101759,-1
+653,1078,have a meal,ăn một bữa,1744382101760,-1
+654,1079,place an order,đặt hàng,1744382101761,-1
+655,1082,salad dressing,nước trộn salad,1744382101762,-1
+656,1089,hotel room,phòng khách sạn,1744382101763,-1
+657,164,live on the coast,sống ở bờ biển,1744382375559,-1
+658,165,watch seagulls,ngắm mòng biển,1744382375560,-1
+659,166,see a whale,nhìn thấy cá voi,1744382375560,-1
+660,167,spot a shark,phát hiện cá mập,1744382375561,-1
+661,168,watch dolphins,ngắm cá heo,1744382375561,-1
+662,169,catch an octopus,bắt bạch tuộc,1744382375562,-1
+663,170,catch fish,bắt cá,1744382375562,-1
+664,171,avoid jellyfish,tránh sứa,1744382375562,-1
+665,172,see a sea horse,nhìn thấy cá ngựa,1744382375563,-1
+666,173,collect seaweed,thu gom rong biển,1744382375563,-1
+667,174,protect coral,bảo vệ san hô,1744382375563,-1
+668,175,explore a coral reef,khám phá rạn san hô,1744382375564,-1
+669,176,eat shellfish,ăn động vật có vỏ,1744382375564,-1
+670,177,collect clams,thu thập nghêu,1744382375564,-1
+671,178,see a starfish,nhìn thấy sao biển,1744382375566,-1
+672,179,watch seals,ngắm hải cẩu,1744382375567,-1
+673,180,protect turtles,bảo vệ rùa,1744382375568,-1
+674,181,catch crabs,bắt cua,1744382375568,-1
+675,182,use a cardinal number,dùng số đếm,1744382375569,-1
+676,183,write an ordinal number,viết số thứ tự,1744382375569,-1
+677,184,use a decimal,dùng số thập phân,1744382375570,-1
+678,185,write a fraction,viết phân số,1744382375570,-1
+679,186,calculate a percentage,tính phần trăm,1744382375571,-1
+680,187,study arithmetic,học số học,1744382375571,-1
+681,188,divide by,chia cho,1744382375571,-1
+682,189,plus something,cộng với,1744382375572,-1
+683,190,minus something,trừ đi,1744382375572,-1
+684,191,multiply by,nhân với,1744382375572,-1
+685,192,equal something,bằng,1744382375574,-1
+686,193,calculate the total,tính tổng,1744382375575,-1
+687,194,a dozen of,một tá,1744382375575,-1
+688,195,around something,khoảng,1744382375576,-1
+689,196,equal zero,bằng không,1744382375577,-1
+690,197,a hundred of,một trăm,1744382375578,-1
+691,198,a thousand of,một nghìn,1744382375579,-1
+692,199,a million of,một triệu,1744382375580,-1
+693,200,a billion of,một tỷ,1744382375580,-1
+694,1202,fine arts,mỹ thuật,1744382481017,-1
+695,1294,take an exam,thi,1744382481017,-1
+696,1101,at the reception,ở lễ tân,1744382633220,-1
+697,1101,reception area,khu vực lễ tân,1744382633221,-1
+698,1102,elevator music,nhạc nền trong thang máy,1744382633221,-1
+699,1102,elevator pitch,bài thuyết trình ngắn gọn,1744382633222,-1
+700,1103,make a reservation,đặt chỗ,1744382633222,-1
+701,1103,cancel a reservation,hủy đặt chỗ,1744382633223,-1
+702,1104,call the bellboy,gọi cậu bé hành lý,1744382633224,-1
+703,1104,bellboy service,dịch vụ của cậu bé hành lý,1744382633225,-1
+704,1105,check out time,thời gian trả phòng,1744382633225,-1
+705,1105,check out of the hotel,trả phòng khách sạn,1744382633226,-1
+706,1106,nursery school teacher,giáo viên mầm non,1744382633227,-1
+707,1106,send someone to nursery school,cho ai đó đi nhà trẻ,1744382633228,-1
+708,1107,teacher's pet,học sinh cưng của giáo viên,1744382633229,-1
+709,1107,become a teacher,trở thành giáo viên,1744382633229,-1
+710,1108,classmate reunion,buổi họp lớp,1744382633230,-1
+711,1108,know someone as a classmate,biết ai đó với tư cách là bạn cùng lớp,1744382633231,-1
+712,1109,public library,thư viện công cộng,1744382633232,-1
+713,1109,library card,thẻ thư viện,1744382633233,-1
+714,1110,ballpoint pen,bút bi,1744382633233,-1
+715,1110,fountain pen,bút máy,1744382633234,-1
+716,1111,mechanical pencil,bút chì bấm,1744382633235,-1
+717,1111,colored pencil,bút chì màu,1744382633236,-1
+718,1112,break the ruler,làm gãy thước kẻ,1744382633236,-1
+719,1112,wooden ruler,thước kẻ gỗ,1744382633237,-1
+720,1113,scientific calculator,máy tính khoa học,1744382633238,-1
+721,1113,basic calculator,máy tính cơ bản,1744382633239,-1
+722,1114,piece of chalk,viên phấn,1744382633241,-1
+723,1114,colored chalk,phấn màu,1744382633242,-1
+724,1115,student life,cuộc sống sinh viên,1744382633243,-1
+725,1115,student union,hội sinh viên,1744382633244,-1
+726,1116,enter the classroom,vào lớp học,1744382633245,-1
+727,1116,leave the classroom,rời khỏi lớp học,1744382633246,-1
+728,1117,primary school student,học sinh tiểu học,1744382633246,-1
+729,1117,primary school teacher,giáo viên tiểu học,1744382633247,-1
+730,1118,secondary school diploma,bằng tốt nghiệp trung học cơ sở,1744382633247,-1
+731,1118,attend secondary school,theo học trung học cơ sở,1744382633248,-1
+732,1119,high school diploma,bằng tốt nghiệp trung học phổ thông,1744382633248,-1
+733,1119,high school student,học sinh trung học phổ thông,1744382633249,-1
+734,1120,vocational school certificate,chứng chỉ trường dạy nghề,1744382633250,-1
+735,1120,vocational school student,học viên trường dạy nghề,1744382633251,-1
+736,1121,college degree,bằng cao đẳng,1744382633251,-1
+737,1121,go to college,đi học cao đẳng,1744382633252,-1
+738,1122,university student,sinh viên đại học,1744382633252,-1
+739,1122,graduate from university,tốt nghiệp đại học,1744382633253,-1
+740,1123,meet with the principal,gặp hiệu trưởng,1744382633253,-1
+741,1123,the principal of the school,hiệu trưởng của trường,1744382633253,-1
+742,1124,write on the blackboard,viết lên bảng đen,1744382633254,-1
+743,1124,erase the blackboard,xóa bảng đen,1744382633254,-1
+744,1125,a pair of compasses,một chiếc compa,1744382633254,-1
+745,1125,use a compass,sử dụng compa,1744382633255,-1
+746,1126,history lesson,bài học lịch sử,1744382633256,-1
+747,1126,ancient history,lịch sử cổ đại,1744382633256,-1
+748,1127,economics degree,bằng kinh tế,1744382633257,-1
+749,1127,economics professor,giáo sư kinh tế,1744382633257,-1
+750,1128,chemistry experiment,thí nghiệm hóa học,1744382633258,-1
+751,1128,organic chemistry,hóa học hữu cơ,1744382633258,-1
+752,1129,biology class,lớp học sinh học,1744382633259,-1
+753,1129,marine biology,sinh học biển,1744382633259,-1
+754,1130,IT support,hỗ trợ IT,1744382633260,-1
+755,1130,IT professional,chuyên gia IT,1744382633260,-1
+756,1131,physical geography,địa lý tự nhiên,1744382633261,-1
+757,1131,human geography,địa lý kinh tế - xã hội,1744382633262,-1
+758,1132,art class,lớp học vẽ,1744382633262,-1
+759,1132,art gallery,phòng trưng bày nghệ thuật,1744382633263,-1
+760,1133,fail a test,trượt một bài kiểm tra,1744382633263,-1
+761,1133,failure rate,tỷ lệ trượt,1744382633263,-1
+762,1134,pass with flying colors,đậu với điểm số xuất sắc,1744382633264,-1
+763,1134,pass an inspection,vượt qua một cuộc kiểm tra,1744382633264,-1
+764,1135,graduate with honors,tốt nghiệp loại giỏi,1744382633265,-1
+765,1135,graduation ceremony,lễ tốt nghiệp,1744382633266,-1
+766,1136,obtain a degree,lấy bằng,1744382633266,-1
+767,1136,pursue a degree,theo đuổi một tấm bằng,1744382633267,-1
+768,1137,school playground,sân chơi trường học,1744382633267,-1
+769,1137,public playground,sân chơi công cộng,1744382633268,-1
+770,1138,wear a uniform,mặc đồng phục,1744382633268,-1
+771,1138,uniform policy,quy định về đồng phục,1744382633268,-1
+772,1139,high grade,điểm cao,1744382633269,-1
+773,1139,low grade,điểm thấp,1744382633269,-1
+774,1140,meet with the form teacher,gặp giáo viên chủ nhiệm,1744382633270,-1
+775,1140,ask the form teacher for advice,hỏi giáo viên chủ nhiệm xin lời khuyên,1744382633270,-1
+776,1141,the proctor will announce the start time,giám thị sẽ thông báo thời gian bắt đầu,1744382633271,-1
+777,1141,follow the instructions of the proctor,tuân theo hướng dẫn của giám thị,1744382633271,-1
+778,1142,a heavy school bag,một chiếc cặp sách nặng,1744382633272,-1
+779,1142,forget to bring your school bag,quên mang cặp sách,1744382633272,-1
+780,1143,the dean's office,văn phòng trưởng khoa,1744382633273,-1
+781,1143,meet with the dean,gặp trưởng khoa,1744382633273,-1
+782,1144,learn a lesson,học được một bài học,1744382633273,-1
+783,1144,miss a lesson,bỏ lỡ một tiết học,1744382633274,-1
+784,1145,enroll in a course,đăng ký một khóa học,1744382633274,-1
+785,1145,complete a course,hoàn thành một khóa học,1744382633275,-1
+786,1146,bright red,đỏ tươi,1744382633276,-1
+787,1146,red wine,rượu vang đỏ,1744382633276,-1
+788,1147,cream-colored,màu kem,1744382633277,-1
+789,1147,ice cream,kem,1744382633278,-1
+790,1148,light purple,tím nhạt,1744382633278,-1
+791,1148,dark purple,tím đậm,1744382633279,-1
+792,1149,black and white,đen trắng,1744382633279,-1
+793,1149,black coffee,cà phê đen,1744382633280,-1
+794,1150,light gray,xám nhạt,1744382633280,-1
+795,1150,dark gray,xám đậm,1744382633280,-1
+796,1151,silver jewelry,trang sức bạc,1744382633281,-1
+797,1151,silver medal,huy chương bạc,1744382633282,-1
+798,1152,gold medal,huy chương vàng,1744382633283,-1
+799,1152,gold watch,đồng hồ vàng,1744382633283,-1
+800,1153,copper wire,dây đồng,1744382633284,-1
+801,1153,copper pot,nồi đồng,1744382633284,-1
+802,1154,dark green,xanh đậm,1744382633285,-1
+803,1154,light green,xanh nhạt,1744382633285,-1
+804,1155,light pink,hồng nhạt,1744382633286,-1
+805,1155,dark pink,hồng đậm,1744382633286,-1
+806,1156,bright yellow,vàng tươi,1744382633287,-1
+807,1156,pale yellow,vàng nhạt,1744382633287,-1
+808,1157,dark brown,nâu đậm,1744382633288,-1
+809,1157,light brown,nâu nhạt,1744382633288,-1
+810,1158,light blue,xanh nhạt,1744382633289,-1
+811,1158,dark blue,xanh đậm,1744382633289,-1
+812,1159,chestnut tree,cây hạt dẻ,1744382633290,-1
+813,1159,chestnut brown,màu nâu hạt dẻ,1744382633290,-1
+814,1160,turquoise jewelry,trang sức màu xanh ngọc bích,1744382633290,-1
+815,1160,light turquoise,xanh ngọc bích nhạt,1744382633291,-1
+816,1161,navy blue uniform,đồng phục màu xanh navy,1744382633291,-1
+817,1161,navy blue tie,cà vạt màu xanh navy,1744382633292,-1
+818,1162,bright red apple,quả táo đỏ tươi,1744382633293,-1
+819,1162,bright red flowers,những bông hoa đỏ tươi,1744382633293,-1
+820,1163,vivid memories,những ký ức sống động,1744382633293,-1
+821,1163,vivid description,mô tả sinh động,1744382633294,-1
+822,1164,black and white,đen trắng,1744382633295,-1
+823,1164,white lie,lời nói dối vô hại,1744382633295,-1
+824,1165,bad weather,thời tiết xấu,1744382633295,-1
+825,1165,good weather,thời tiết tốt,1744382633296,-1
+826,1166,feel warm,cảm thấy ấm áp,1744382633296,-1
+827,1166,keep warm,giữ ấm,1744382633296,-1
+828,1167,wind speed,tốc độ gió,1744382633297,-1
+829,1167,against the wind,ngược gió,1744382633297,-1
+830,1168,rainy day,ngày mưa,1744382633298,-1
+831,1168,light rain,mưa nhỏ,1744382633299,-1
+832,1169,high temperature,nhiệt độ cao,1744382633299,-1
+833,1169,low temperature,nhiệt độ thấp,1744382633301,-1
+834,1170,check the weather forecast,kiểm tra dự báo thời tiết,1744382633301,-1
+835,1170,according to the weather forecast,theo dự báo thời tiết,1744382633302,-1
+836,1171,sunny weather,thời tiết nắng,1744382633302,-1
+837,1171,enjoy the sunny weather,tận hưởng thời tiết nắng,1744382633303,-1
+838,1172,bathe in sunshine,tắm trong ánh nắng mặt trời,1744382633303,-1
+839,1172,morning sunshine,ánh nắng buổi sáng,1744382633304,-1
+840,1173,icy conditions,điều kiện băng giá,1744382633304,-1
+841,1173,icy wind,gió lạnh buốt,1744382633305,-1
+842,1174,a relaxed atmosphere,một bầu không khí thoải mái,1744382633305,-1
+843,1174,the Earth's atmosphere,bầu khí quyển của Trái Đất,1744382633305,-1
+844,1175,dry climate,khí hậu khô,1744382633306,-1
+845,1175,dry air,không khí khô,1744382633306,-1
+846,1176,sun rise,mặt trời mọc,1744382633306,-1
+847,1176,sun set,mặt trời lặn,1744382633307,-1
+848,1177,cloudy day,ngày nhiều mây,1744382633307,-1
+849,1177,white clouds,mây trắng,1744382633307,-1
+850,1178,foggy weather,thời tiết sương mù,1744382633308,-1
+851,1178,dense fog,sương mù dày đặc,1744382633308,-1
+852,1179,heavy snow,tuyết rơi dày,1744382633309,-1
+853,1179,light snow,tuyết rơi nhẹ,1744382633309,-1
+854,1180,cold weather,thời tiết lạnh,1744382633310,-1
+855,1180,feel cold,cảm thấy lạnh,1744382633310,-1
+856,1181,cool down,hạ nhiệt,1744382633311,-1
+857,1181,cool breeze,làn gió mát,1744382633311,-1
+858,1182,hot weather,thời tiết nóng,1744382633312,-1
+859,1182,feel hot,cảm thấy nóng,1744382633312,-1
+860,1183,wet clothes,quần áo ướt,1744382633313,-1
+861,1183,wet paint,sơn ướt,1744382633313,-1
+862,1184,erratic pattern,mô hình thất thường,1744382633314,-1
+863,1184,erratic performance,hiệu suất thất thường,1744382633315,-1
+864,1185,thunder and lightning,sấm và chớp,1744382633315,-1
+865,1185,a clap of thunder,một tiếng sấm rền,1744382633316,-1
+866,1186,large hailstones,những viên mưa đá lớn,1744382633316,-1
+867,1186,a shower of hailstones,một trận mưa đá,1744382633317,-1
+868,1187,blustery conditions,điều kiện gió mạnh,1744382633317,-1
+869,1187,a blustery wind,một cơn gió mạnh,1744382633318,-1
+870,1188,a heavy downpour,một trận mưa rào lớn,1744382633318,-1
+871,1188,sudden downpour,mưa rào bất ngờ,1744382633319,-1
+872,1189,wear a raincoat,mặc áo mưa,1744382633320,-1
+873,1189,take a raincoat with you,mang theo áo mưa,1744382633320,-1
+874,1190,severe blizzard,bão tuyết dữ dội,1744382633321,-1
+875,1190,blizzard conditions,điều kiện bão tuyết,1744382633321,-1
+876,1191,see a rainbow,nhìn thấy cầu vồng,1744382633321,-1
+877,1191,chase rainbows,theo đuổi những điều viển vông,1744382633322,-1
+878,1192,morning dew,sương buổi sáng,1744382633322,-1
+879,1192,dew on the flowers,sương trên những bông hoa,1744382633323,-1
+880,1193,icy sleet,mưa tuyết đóng băng,1744382633323,-1
+881,1193,light sleet,mưa tuyết nhẹ,1744382633323,-1
+882,1194,stormy seas,biển động,1744382633324,-1
+883,1194,stormy relationship,mối quan hệ sóng gió,1744382633324,-1
+884,1195,a flurry of snowflakes,một trận mưa tuyết nhẹ,1744382633325,-1
+885,1195,snowflake pattern,hoa văn bông tuyết,1744382633325,-1
+886,1196,a muddy puddle,một vũng nước bùn,1744382633326,-1
+887,1196,step over a puddle,bước qua một vũng nước,1744382633327,-1
+888,1197,lightning strike,sét đánh,1744382633327,-1
+889,1197,forked lightning,sét hình tia,1744382633328,-1
+890,1198,mild climate,khí hậu ôn hòa,1744382633329,-1
+891,1198,mild winter,mùa đông ôn hòa,1744382633329,-1
+892,1199,dull day,ngày u ám,1744382633329,-1
+893,1199,dull colors,màu sắc nhợt nhạt,1744382633330,-1
+894,1200,seek shelter,tìm nơi trú ẩn,1744382633330,-1
+895,1200,provide shelter,cung cấp nơi trú ẩn,1744382633331,-1
+896,1501,culinary herbs,các loại rau thơm dùng trong nấu ăn,1744382996472,-1
+897,1502,beat around the bush,nói vòng vo tam quốc,1744382996473,-1
+898,1503,climbing a coconut tree,trèo cây dừa,1744382996473,-1
+899,1504,the apple doesn't fall far from the tree,con nhà tông không giống lông cũng giống cánh,1744382996474,-1
+900,1505,arid shrubland,vùng cây bụi khô cằn,1744382996474,-1
+901,1506,made in Denmark,sản xuất tại Đan Mạch,1744382996474,-1
+902,1507,the south of England,miền nam nước Anh,1744382996475,-1
+903,1508,Swedish meatballs,thịt viên Thụy Điển,1744382996475,-1
+904,1509,the Austrian Alps,dãy Alps của Áo,1744382996476,-1
+905,1510,the outback of Australia,vùng hẻo lánh của Úc,1744382996476,-1
+906,1511,French wine,rượu vang Pháp,1744382996477,-1
+907,1512,German beer,bia Đức,1744382996477,-1
+908,1513,Swiss cheese,phô mai Thụy Sĩ,1744382996478,-1
+909,1514,Greek salad,salad Hy Lạp,1744382996478,-1
+910,1515,Italian leather,da thuộc Ý,1744382996479,-1
+911,1516,Spanish guitar,đàn guitar Tây Ban Nha,1744382996480,-1
+912,1517,Russian vodka,vodka Nga,1744382996481,-1
+913,1518,Canadian dollar,đô la Canada,1744382996482,-1
+914,1519,Mexican food,đồ ăn Mexico,1744382996482,-1
+915,1520,American dream,giấc mơ Mỹ,1744382996482,-1
+916,1521,Brazilian coffee,cà phê Brazil,1744382996483,-1
+917,1522,Japanese cuisine,ẩm thực Nhật Bản,1744382996483,-1
+918,1523,Korean drama,phim truyền hình Hàn Quốc,1744382996484,-1
+919,1524,Chinese New Year,Tết Nguyên Đán của Trung Quốc,1744382996484,-1
+920,1525,a school of herring,một đàn cá trích,1744382996484,-1
+921,1526,skate fishing,câu cá đuối,1744382996485,-1
+922,1527,smoked salmon,cá hồi hun khói,1744382996485,-1
+923,1528,jumbo prawns,tôm sú,1744382996486,-1
+924,1529,grilled cuttlefish,mực nang nướng,1744382996486,-1
+925,1530,lobster bisque,súp tôm hùm,1744382996487,-1
+926,1531,squid ink pasta,mì ống mực,1744382996487,-1
+927,1532,shrimp cocktail,cocktail tôm,1744382996487,-1
+928,1533,oyster stew,súp hàu,1744382996488,-1
+929,1534,crab cakes,bánh cua,1744382996488,-1
+930,1535,cockle soup,súp nghêu,1744382996489,-1
+931,1536,scallop ceviche,gỏi sò điệp,1744382996489,-1
+932,1537,grilled octopus,bạch tuộc nướng,1744382996489,-1
+933,1538,fish and chips,cá và khoai tây chiên,1744382996490,-1
+934,1539,eel pie,bánh lươn,1744382996490,-1
+935,1540,mussel chowder,súp vẹm,1744382996491,-1
+936,1541,clam bake,tiệc nướng ngao,1744382996491,-1
+937,1542,jellyfish sting,vết đốt của sứa,1744382996492,-1
+938,1543,charcoal grill,bếp nướng than,1744382996492,-1
+939,1544,rechargeable battery,pin sạc,1744382996492,-1
+940,1545,gasoline station,trạm xăng,1744382996493,-1
+941,1546,gas turbine,tuabin khí,1744382996493,-1
+942,1547,sunrise and sunset,bình minh và hoàng hôn,1744382996493,-1
+943,1548,the four winds,bốn phương gió,1744382996494,-1
+944,1549,a waterfall of tears,một dòng thác nước mắt,1744382996494,-1
+945,1550,oil refinery capacity,công suất nhà máy lọc dầu,1744382996495,-1
+946,1551,nuclear reactor core,lõi lò phản ứng hạt nhân,1744382996495,-1
+947,1552,hydroelectric dam,đập thủy điện,1744382996496,-1
+948,1553,coal-fired power plant,nhà máy điện đốt than,1744382996496,-1
+949,1554,step-down transformer,máy biến áp hạ thế,1744382996496,-1
+950,1555,intense heat,nhiệt độ cao,1744382996497,-1
+951,1556,natural gas pipeline,đường ống dẫn khí đốt tự nhiên,1744382996498,-1
+952,1557,diesel fuel,nhiên liệu diesel,1744382996498,-1
+953,1558,solar power plant,nhà máy điện mặt trời,1744382996498,-1
+954,1559,professional dancer,vũ công chuyên nghiệp,1744382996499,-1
+955,1560,fashion designer,nhà thiết kế thời trang,1744382996499,-1
+956,1561,stage magician,nhà ảo thuật sân khấu,1744382996500,-1
+957,1562,local tour guide,hướng dẫn viên du lịch địa phương,1744382996500,-1
+958,1563,experienced sailor,thủy thủ dày dặn kinh nghiệm,1744382996501,-1
+959,1564,football commentator,bình luận viên bóng đá,1744382996501,-1
+960,1565,dental check-up,kiểm tra răng miệng,1744382996502,-1
+961,1566,the postman always rings twice,người đưa thư luôn bấm chuông hai lần,1744382996502,-1
+962,1567,famous writer,nhà văn nổi tiếng,1744382996502,-1
+963,1568,airline pilot,phi công hãng hàng không,1744382996503,-1
+964,1569,emergency plumber,thợ sửa ống nước khẩn cấp,1744382996503,-1
+965,1570,bespoke tailor,thợ may đo,1744382996504,-1
+966,1571,senior copywriter,chuyên viên viết quảng cáo cấp cao,1744382996504,-1
+967,1572,investigative journalist,nhà báo điều tra,1744382996505,-1
+968,1573,corner grocer,cửa hàng tạp hóa ở góc phố,1744382996505,-1
+969,1574,sales clerk,nhân viên bán hàng,1744382996505,-1
+970,1575,personal assistant,trợ lý cá nhân,1744382996506,-1
+971,1576,runway model,người mẫu sàn diễn,1744382996506,-1
+972,1577,freelance platform,nền tảng việc làm tự do,1744382996506,-1
+973,1578,management consultant,chuyên gia tư vấn quản lý,1744382996507,-1
+974,1579,being self-employed,việc tự kinh doanh,1744382996507,-1
+975,1580,project supervisor,người giám sát dự án,1744382996507,-1
+976,1581,regional sales manager,trưởng phòng kinh doanh khu vực,1744382996508,-1
+977,1582,senior production manager,quản đốc sản xuất cấp cao,1744382996508,-1
+978,1583,auto mechanic,thợ sửa ô tô,1744382996509,-1
+979,1584,the managing director's office,văn phòng của giám đốc điều hành,1744382996509,-1
+980,1585,efficient personal assistant,trợ lý cá nhân hiệu quả,1744382996509,-1
+981,1586,experienced hairdresser,thợ làm tóc có kinh nghiệm,1744382996510,-1
+982,1587,landscape architect,kiến trúc sư cảnh quan,1744382996510,-1
+983,1588,civil engineer,kỹ sư xây dựng,1744382996510,-1
+984,1589,animal hospital,bệnh viện thú y,1744382996511,-1
+985,1590,handmade shoes,giày thủ công,1744382996512,-1
+986,1591,certified translator,người dịch có chứng chỉ,1744382996513,-1
+987,1592,simultaneous interpreter,phiên dịch viên đồng thời,1744382996513,-1
+988,1593,municipal sanitation worker,công nhân vệ sinh đô thị,1744382996514,-1
+989,1594,senior business manager,giám đốc kinh doanh cấp cao,1744382996514,-1
+990,1595,police officer on duty,sĩ quan cảnh sát đang làm nhiệm vụ,1744382996515,-1
+991,1596,personnel management,quản lý nhân sự,1744382996515,-1
+992,1597,primary school teacher,giáo viên tiểu học,1744382996516,-1
+993,1598,general practitioner,bác sĩ đa khoa,1744382996516,-1
+994,1599,registered nurse,y tá có chứng chỉ hành nghề,1744382996516,-1
+995,1600,local farmer,nông dân địa phương,1744382996517,-1
+996,1401,have a taste of guava,nếm thử ổi,1744383024244,-1
+997,1402,as sweet as an apricot,ngọt ngào như quả mơ,1744383024244,-1
+998,1403,a handful of blueberries,một nắm việt quất,1744383024245,-1
+999,1404,the smell of durian fills the room,mùi sầu riêng lan tỏa khắp phòng,1744383024245,-1
+1000,1405,peel a lychee,bóc vỏ quả vải,1744383024246,-1
+1001,1406,the sourness of tamarind,vị chua của me,1744383024247,-1
+1002,1407,a handful of kumquats,một nắm quất,1744383024248,-1
+1003,1408,as cute as a piglet,dễ thương như một chú heo con,1744383024248,-1
+1004,1409,a mother sow,một con lợn mẹ,1744383024249,-1
+1005,1410,eat like a pig,ăn như lợn,1744383024249,-1
+1006,1410,sweat like a pig,đổ mồ hôi như tắm,1744383024250,-1
+1007,1411,like water off a duck's back,nước đổ lá khoai,1744383024250,-1
+1008,1412,wild animal,động vật hoang dã,1744383024250,-1
+1009,1412,domestic animal,động vật nuôi,1744383024252,-1
+1010,1413,a herd of goats,một đàn dê,1744383024253,-1
+1011,1414,hold your horses,bình tĩnh nào,1744383024254,-1
+1012,1415,a silly goose,một người ngốc nghếch,1744383024254,-1
+1013,1416,work like a donkey,làm việc quần quật,1744383024255,-1
+1014,1417,count sheep,đếm cừu (để dễ ngủ),1744383024256,-1
+1015,1418,strong as an ox,khỏe như trâu,1744383024256,-1
+1016,1419,a dog's life,cuộc sống khổ sở,1744383024257,-1
+1017,1419,go to the dogs,"xuống dốc, suy tàn",1744383024257,-1
+1018,1420,curiosity killed the cat,tò mò hại thân,1744383024258,-1
+1019,1421,as busy as a chicken with its head cut off,bận rộn không ngừng nghỉ,1744383024258,-1
+1020,1422,proud as a rooster,kiêu hãnh như gà trống,1744383024259,-1
+1021,1423,as scarce as hen's teeth,hiếm có khó tìm,1744383024259,-1
+1022,1424,till the cows come home,"rất lâu, vô thời hạn",1744383024259,-1
+1023,1425,take the bull by the horns,đương đầu với khó khăn,1744383024260,-1
+1024,1426,as gentle as a calf,hiền lành như một chú bê,1744383024260,-1
+1025,1427,pull a rabbit out of a hat,tạo ra điều bất ngờ,1744383024261,-1
+1026,1428,wise as an owl,khôn ngoan như cú,1744383024261,-1
+1027,1429,like a deer caught in headlights,"bất ngờ, không biết làm gì",1744383024262,-1
+1028,1430,as blind as a bat,mù như dơi,1744383024262,-1
+1029,1431,a mink coat,một chiếc áo khoác lông chồn,1744383024263,-1
+1030,1432,monkey business,"trò hề, trò tinh nghịch",1744383024263,-1
+1031,1433,snake in the grass,"kẻ phản bội, kẻ giấu mặt",1744383024264,-1
+1032,1434,quick as a lizard,nhanh như thằn lằn,1744383024264,-1
+1033,1435,as tall as a giraffe,cao như hươu cao cổ,1744383024265,-1
+1034,1436,bear with me,hãy kiên nhẫn với tôi,1744383024265,-1
+1035,1437,thick-skinned as a rhino,"chai lì, không dễ bị ảnh hưởng",1744383024265,-1
+1036,1438,the elephant in the room,vấn đề rõ ràng nhưng bị bỏ qua,1744383024266,-1
+1037,1439,stealthy as a panther,lén lút như báo đen,1744383024266,-1
+1038,1440,change one's spots (like a leopard),"giang sơn dễ đổi, bản tính khó dời",1744383024267,-1
+1039,1441,fight like tigers,chiến đấu ác liệt,1744383024268,-1
+1040,1442,brave as a lion,dũng cảm như sư tử,1744383024269,-1
+1041,1443,sly as a fox,gian xảo như cáo,1744383024269,-1
+1042,1444,as old as the dinosaurs,cổ xưa như khủng long,1744383024270,-1
+1043,1445,slow and steady wins the race (like the tortoise and the hare),chậm mà chắc,1744383024270,-1
+1044,1446,slow as a snail,chậm như sên,1744383024271,-1
+1045,1447,as black as a crow,đen như quạ,1744383024271,-1
+1046,1448,parrot fashion,nói như vẹt,1744383024271,-1
+1047,1449,as hungry as a caterpillar,đói như sâu,1744383024272,-1
+1048,1450,emerge from the cocoon,thoát ra khỏi kén,1744383024273,-1
+1049,1451,butterflies in my stomach,"cảm giác bồn chồn, lo lắng",1744383024273,-1
+1050,1452,as fast as a dragonfly,nhanh như chuồn chuồn,1744383024273,-1
+1051,1453,as quiet as a cricket,yên tĩnh như dế,1744383024274,-1
+1052,1454,jump like a grasshopper,nhảy như châu chấu,1744383024274,-1
+1053,1455,as unwelcome as a cockroach in the kitchen,không được chào đón như gián trong bếp,1744383024275,-1
+1054,1456,as busy as a beetle,bận rộn như bọ,1744383024275,-1
+1055,1457,infested with termites,bị mối xông,1744383024275,-1
+1056,1458,busy as an ant,bận rộn như kiến,1744383024276,-1
+1057,1459,as annoying as a mosquito,phiền toái như muỗi,1744383024276,-1
+1058,1460,as small as a ladybug,nhỏ như bọ rùa,1744383024276,-1
+1059,1461,caught in a spider's web,mắc kẹt trong một tình huống khó khăn,1744383024277,-1
+1060,1462,twinkle like a firefly,lấp lánh như đom đóm,1744383024277,-1
+1061,1463,fly on the wall,người quan sát bí mật,1744383024278,-1
+1062,1464,busy as a bee,bận rộn như ong,1744383024279,-1
+1063,1465,as angry as a hornet (similar to wasp),giận dữ như ong đốt,1744383024280,-1
+1064,1466,move like a centipede,di chuyển như rết,1744383024280,-1
+1065,1467,take a class,tham gia một lớp học,1744383024280,-1
+1066,1468,enter the classroom,vào lớp học,1744383024281,-1
+1067,1469,study from the textbook,học từ sách giáo khoa,1744383024281,-1
+1068,1470,work through the workbook,làm hết cuốn bài tập,1744383024282,-1
+1069,1471,look up in a reference book,tra cứu trong sách tham khảo,1744383024283,-1
+1070,1472,fill a notebook with notes,ghi đầy sổ tay bằng các ghi chú,1744383024283,-1
+1071,1473,scribble on a notepad,viết nguệch ngoạc trên giấy nhớ,1744383024284,-1
+1072,1474,a sharp pencil,một chiếc bút chì nhọn,1744383024284,-1
+1073,1475,draw with crayons,vẽ bằng bút chì màu,1744383024285,-1
+1074,1476,a manual pencil sharpener,một cái gọt bút chì bằng tay,1744383024285,-1
+1075,1477,rub out with an eraser,tẩy bằng cục tẩy,1744383024286,-1
+1076,1478,a fountain pen,một chiếc bút máy,1744383024286,-1
+1077,1479,a retractable ballpoint pen,một chiếc bút bi bấm,1744383024287,-1
+1078,1480,a sheet of paper,một tờ giấy,1744383024287,-1
+1079,1481,clear the desk,dọn dẹp bàn,1744383024287,-1
+1080,1482,read a map,đọc bản đồ,1744383024288,-1
+1081,1483,a tube of glue,một tuýp keo,1744383024288,-1
+1082,1484,a pair of scissors,một cái kéo,1744383024289,-1
+1083,1485,a wooden ruler,một chiếc thước gỗ,1744383024289,-1
+1084,1486,a half-circle protractor,một chiếc thước đo góc hình bán nguyệt,1744383024290,-1
+1085,1487,black ink,mực đen,1744383024290,-1
+1086,1488,a piece of chalk,một viên phấn,1744383024291,-1
+1087,1489,an expanding folder,một chiếc cặp tài liệu có thể mở rộng,1744383024291,-1
+1088,1490,climb a tree,trèo cây,1744383024291,-1
+1089,1491,a pine forest,một rừng thông,1744383024292,-1
+1090,1492,a cedar chest,một chiếc rương gỗ tuyết tùng,1744383024292,-1
+1091,1493,strong as an oak,mạnh mẽ như cây sồi,1744383024292,-1
+1092,1494,covered in ivy,phủ đầy cây thường xuân,1744383024293,-1
+1093,1495,covered in moss,phủ đầy rêu,1744383024293,-1
+1094,1496,grow like mushrooms,mọc nhanh như nấm,1744383024293,-1
+1095,1497,a field of wheat,một cánh đồng lúa mì,1744383024294,-1
+1096,1498,sweet corn,ngô ngọt,1744383024294,-1
+1097,1499,a bouquet of flowers,một bó hoa,1744383024295,-1
+1098,1500,green grass,cỏ xanh,1744383024295,-1
+1099,1301,a wide range of subjects,một loạt các môn học,1744383055115,-1
+1100,1302,pass with flying colors,đỗ với điểm số xuất sắc,1744383055116,-1
+1101,1303,make your mark,tạo dấu ấn,1744383055116,-1
+1102,1304,highly qualified,có trình độ cao,1744383055117,-1
+1103,1305,take attendance,điểm danh,1744383055117,-1
+1104,1306,in someone's absence,trong sự vắng mặt của ai đó,1744383055118,-1
+1105,1307,turn on the projector,bật máy chiếu,1744383055118,-1
+1106,1308,refer to the textbook,tham khảo sách giáo khoa,1744383055119,-1
+1107,1309,ask a question,hỏi một câu hỏi,1744383055119,-1
+1108,1310,find the answer,tìm ra câu trả lời,1744383055119,-1
+1109,1311,learn from your mistakes,học hỏi từ những sai lầm của bạn,1744383055120,-1
+1110,1312,have the right to,có quyền,1744383055120,-1
+1111,1313,go wrong,"hỏng, sai",1744383055120,-1
+1112,1314,on the register,trong danh sách đăng ký,1744383055121,-1
+1113,1315,attend the assembly,tham dự buổi tập trung,1744383055121,-1
+1114,1316,go on holiday,đi nghỉ,1744383055121,-1
+1115,1317,a teacher's pet,học sinh cưng của giáo viên,1744383055122,-1
+1116,1318,a model pupil,một học sinh gương mẫu,1744383055123,-1
+1117,1319,meet on the playground,gặp nhau ở sân chơi,1744383055123,-1
+1118,1320,borrow books from the library,mượn sách từ thư viện,1744383055123,-1
+1119,1321,the hall is packed,hội trường chật kín người,1744383055124,-1
+1120,1322,live in the dormitory,sống ở ký túc xá,1744383055124,-1
+1121,1323,lock your locker,khóa tủ khóa của bạn,1744383055124,-1
+1122,1324,enter the classroom,vào lớp học,1744383055125,-1
+1123,1325,a piece of chalk,một viên phấn,1744383055126,-1
+1124,1326,learn a lesson,rút ra một bài học,1744383055127,-1
+1125,1327,do your homework,làm bài tập về nhà,1744383055127,-1
+1126,1328,take a test,làm bài kiểm tra,1744383055128,-1
+1127,1329,husband and wife,vợ chồng,1744383055128,-1
+1128,1330,a loving grandson,một người cháu trai đáng yêu,1744383055129,-1
+1129,1331,my father's brother is my uncle,anh trai của bố tôi là chú tôi,1744383055129,-1
+1130,1332,my mother's sister is my aunt,chị gái của mẹ tôi là cô tôi,1744383055130,-1
+1131,1333,proud of my niece,tự hào về cháu gái của tôi,1744383055131,-1
+1132,1334,a mischievous nephew,một người cháu trai tinh nghịch,1744383055132,-1
+1133,1335,welcome our son-in-law,chào mừng con rể của chúng tôi,1744383055132,-1
+1134,1336,proud of our daughter-in-law,tự hào về con dâu của chúng tôi,1744383055132,-1
+1135,1337,a sweet granddaughter,một người cháu gái ngọt ngào,1744383055133,-1
+1136,1338,my mother's father is my grandfather,bố của mẹ tôi là ông tôi,1744383055133,-1
+1137,1339,wife and husband,vợ và chồng,1744383055134,-1
+1138,1340,"like father, like son",cha nào con nấy,1744383055134,-1
+1139,1341,mother tongue,tiếng mẹ đẻ,1744383055135,-1
+1140,1342,"like mother, like daughter",mẹ nào con nấy,1744383055135,-1
+1141,1343,a son's love,tình yêu của người con trai,1744383055136,-1
+1142,1344,sisterly love,tình chị em,1744383055137,-1
+1143,1345,brotherly love,tình anh em,1744383055138,-1
+1144,1346,my father's mother is my grandmother,mẹ của bố tôi là bà tôi,1744383055138,-1
+1145,1347,meet my brother-in-law,gặp anh rể của tôi,1744383055139,-1
+1146,1348,a close cousin,một người anh em họ thân thiết,1744383055139,-1
+1147,1349,proud parents,những bậc cha mẹ tự hào,1744383055140,-1
+1148,1350,distant relatives,người thân ở xa,1744383055141,-1
+1149,1351,meet the mother-in-law,gặp mẹ vợ/chồng,1744383055141,-1
+1150,1352,respect your father-in-law,kính trọng bố vợ/chồng của bạn,1744383055142,-1
+1151,1353,welcome my sister-in-law,chào mừng chị/em dâu của tôi,1744383055143,-1
+1152,1354,adopt a new approach,áp dụng một phương pháp mới,1744383055143,-1
+1153,1355,raise children,nuôi dạy con cái,1744383055144,-1
+1154,1356,take good care of,chăm sóc tốt,1744383055144,-1
+1155,1357,trace your family tree,truy tìm cây gia phả của bạn,1744383055144,-1
+1156,1358,anniversary celebration,lễ kỷ niệm,1744383055145,-1
+1157,1359,a close-knit group,một nhóm gắn bó,1744383055145,-1
+1158,1360,loving stepchild,con riêng đáng yêu,1744383055146,-1
+1159,1361,close to my half-brother,gần gũi với anh trai cùng mẹ khác cha của tôi,1744383055147,-1
+1160,1362,my father's daughter from another marriage is my half-sister,con gái của bố tôi từ một cuộc hôn nhân khác là em gái cùng cha khác mẹ của tôi,1744383055148,-1
+1161,1363,ask my godfather for advice,hỏi cha đỡ đầu của tôi lời khuyên,1744383055149,-1
+1162,1364,hereditary condition,tình trạng di truyền,1744383055149,-1
+1163,1365,a loving stepmother,một người mẹ kế yêu thương,1744383055150,-1
+1164,1366,a supportive stepfather,một người cha dượng luôn ủng hộ,1744383055150,-1
+1165,1367,an orphan child,một đứa trẻ mồ côi,1744383207983,-1
+1166,1368,the next generation,thế hệ tiếp theo,1744383207984,-1
+1167,1369,orange peel,vỏ cam,1744383207984,-1
+1168,1370,lemon juice,nước cốt chanh,1744383207985,-1
+1169,1371,mango smoothie,sinh tố xoài,1744383207985,-1
+1170,1372,apple pie,bánh táo,1744383207986,-1
+1171,1373,tangerine juice,nước quýt,1744383207986,-1
+1172,1374,raisins and grapes,nho khô và nho tươi,1744383207986,-1
+1173,1375,strawberry jam,mứt dâu tây,1744383207987,-1
+1174,1376,honeydew melon,dưa bở,1744383207987,-1
+1175,1377,passion fruit pulp,cùi chanh dây,1744383207987,-1
+1176,1378,grapefruit juice,nước ép bưởi chùm,1744383207988,-1
+1177,1379,watermelon seeds,hạt dưa hấu,1744383207988,-1
+1178,1380,peach fuzz,lớp lông tơ trên quả đào,1744383207990,-1
+1179,1381,pear cider,rượu táo lê,1744383207991,-1
+1180,1382,banana peel,vỏ chuối,1744383207992,-1
+1181,1383,plum sauce,tương mận,1744383207992,-1
+1182,1384,green papaya salad,gỏi đu đủ xanh,1744383207993,-1
+1183,1385,avocado toast,bánh mì nướng bơ,1744383207993,-1
+1184,1386,starfruit juice,nước ép khế,1744383207993,-1
+1185,1387,pineapple juice,nước ép dứa,1744383207994,-1
+1186,1388,coconut milk,nước cốt dừa,1744383207994,-1
+1187,1389,raspberry pie,bánh mâm xôi,1744383207994,-1
+1188,1390,nectarine salad,salad nectarine,1744383207995,-1
+1189,1391,mulberry juice,nước ép dâu tằm,1744383207995,-1
+1190,1392,raisin bread,bánh mì nho khô,1744383207995,-1
+1191,1393,jackfruit curry,cà ri mít,1744383207996,-1
+1192,1394,dried persimmon,hồng khô,1744383207996,-1
+1193,1395,dragon fruit smoothie,sinh tố thanh long,1744383207996,-1
+1194,1396,custard apple shake,sinh tố na,1744383207997,-1
+1195,1397,quince paste,mứt mộc qua,1744383207997,-1
+1196,1398,cherry pie,bánh anh đào,1744383207998,-1
+1197,1399,kiwi juice,nước ép kiwi,1744383207998,-1
+1198,1400,pomegranate seeds,hạt lựu,1744383207999,-1
+1199,1701,borrow from someone,mượn từ ai đó,1744383435699,-1
+1200,1701,borrow something from someone,mượn cái gì đó từ ai đó,1744383435700,-1
+1201,1702,rent out,cho thuê,1744383435700,-1
+1202,1702,for rent,để cho thuê,1744383435701,-1
+1203,1703,distribution network,mạng lưới phân phối,1744383435701,-1
+1204,1703,distribution channel,kênh phân phối,1744383435702,-1
+1205,1704,co-ordinate with someone,phối hợp với ai đó,1744383435708,-1
+1206,1704,co-ordinate between...,phối hợp giữa...,1744383435708,-1
+1207,1705,make a purchase,thực hiện mua hàng,1744383435709,-1
+1208,1705,purchase order,đơn đặt hàng,1744383435710,-1
+1209,1706,listed on the stock exchange,niêm yết trên sàn giao dịch chứng khoán,1744383435711,-1
+1210,1706,stock exchange index,chỉ số sở giao dịch chứng khoán,1744383435712,-1
+1211,1707,stock market crash,sự sụp đổ của thị trường chứng khoán,1744383435712,-1
+1212,1707,stock market analysis,phân tích thị trường chứng khoán,1744383435713,-1
+1213,1708,seize the opportunity,nắm bắt cơ hội,1744383435714,-1
+1214,1708,golden opportunity,cơ hội vàng,1744383435714,-1
+1215,1709,rise to the challenge,đương đầu với thử thách,1744383435715,-1
+1216,1709,face a challenge,đối mặt với một thử thách,1744383435715,-1
+1217,1710,career development,phát triển sự nghiệp,1744383435716,-1
+1218,1710,career goals,mục tiêu nghề nghiệp,1744383435716,-1
+1219,1711,enroll in an intensive course,đăng ký một khóa học cấp tốc,1744383435716,-1
+1220,1711,complete an intensive course,hoàn thành một khóa học cấp tốc,1744383435717,-1
+1221,1712,chamber of commerce,phòng thương mại,1744383435717,-1
+1222,1712,e-commerce,thương mại điện tử,1744383435717,-1
+1223,1713,costly mistake,sai lầm đắt giá,1744383435718,-1
+1224,1713,costly error,lỗi tốn kém,1744383435718,-1
+1225,1714,be responsible for something,chịu trách nhiệm về điều gì đó,1744383435719,-1
+1226,1714,take responsible action,hành động có trách nhiệm,1744383435719,-1
+1227,1715,communicate with someone,giao tiếp với ai đó,1744383435720,-1
+1228,1715,communicate effectively,giao tiếp hiệu quả,1744383435720,-1
+1229,1716,study abroad,du học,1744383435721,-1
+1230,1716,live abroad,sống ở nước ngoài,1744383435721,-1
+1231,1717,receive an inheritance,nhận một khoản thừa kế,1744383435722,-1
+1232,1717,leave an inheritance,để lại một khoản thừa kế,1744383435722,-1
+1233,1718,make a fortune,kiếm được một gia tài,1744383435723,-1
+1234,1718,cost a fortune,tốn một gia tài,1744383435723,-1
+1235,1719,property rights,quyền sở hữu tài sản,1744383435724,-1
+1236,1719,intellectual property,tài sản trí tuệ,1744383435724,-1
+1237,1720,use a cash machine,sử dụng máy rút tiền tự động,1744383435724,-1
+1238,1720,find a cash machine,tìm một máy rút tiền tự động,1744383435725,-1
+1239,1721,log in to your online account,đăng nhập vào tài khoản trực tuyến của bạn,1744383435725,-1
+1240,1721,manage your online account,quản lý tài khoản trực tuyến của bạn,1744383435726,-1
+1241,1722,take out an insurance policy,mua một hợp đồng bảo hiểm,1744383435727,-1
+1242,1722,file an insurance claim,nộp đơn yêu cầu bồi thường bảo hiểm,1744383435727,-1
+1243,1723,pay by credit card,thanh toán bằng thẻ tín dụng,1744383435728,-1
+1244,1723,credit card statement,bảng sao kê thẻ tín dụng,1744383435728,-1
+1245,1724,pay with a debit card,thanh toán bằng thẻ ghi nợ,1744383435729,-1
+1246,1724,debit card transaction,giao dịch bằng thẻ ghi nợ,1744383435729,-1
+1247,1725,sign a rental contract,ký hợp đồng thuê,1744383435730,-1
+1248,1725,break a rental contract,phá vỡ hợp đồng thuê,1744383435730,-1
+1249,1726,get a discount,được giảm giá,1744383435731,-1
+1250,1726,offer a discount,cung cấp giảm giá,1744383435731,-1
+1251,1727,exceed the credit limit,vượt quá hạn mức tín dụng,1744383435732,-1
+1252,1727,stay within the credit limit,duy trì trong hạn mức tín dụng,1744383435732,-1
+1253,1728,take a survey,tham gia một cuộc khảo sát,1744383435733,-1
+1254,1728,conduct a survey,thực hiện một cuộc khảo sát,1744383435733,-1
+1255,1729,in possession of something,sở hữu cái gì đó,1744383435734,-1
+1256,1729,take possession of something,chiếm hữu cái gì đó,1744383435734,-1
+1257,1730,gender equality,bình đẳng giới,1744383435735,-1
+1258,1730,racial equality,bình đẳng chủng tộc,1744383435735,-1
+1259,1731,fight poverty,chống đói nghèo,1744383435735,-1
+1260,1731,alleviate poverty,giảm bớt đói nghèo,1744383435736,-1
+1261,1732,charge someone for something,tính phí ai đó cho cái gì đó,1744383435736,-1
+1262,1732,free of charge,miễn phí,1744383435737,-1
+1263,1733,outsource to a third party,thuê ngoài cho bên thứ ba,1744383435737,-1
+1264,1733,outsource IT services,thuê ngoài dịch vụ IT,1744383435737,-1
+1265,1734,apply for a grant,nộp đơn xin tài trợ,1744383435738,-1
+1266,1734,award a grant,trao tặng một khoản tài trợ,1744383435738,-1
+1267,1735,warehouse management,quản lý kho,1744383435739,-1
+1268,1735,warehouse worker,công nhân kho,1744383435739,-1
+1269,1736,sign a lease,ký hợp đồng thuê,1744383435740,-1
+1270,1736,terminate a lease,chấm dứt hợp đồng thuê,1744383435740,-1
+1271,1737,in-house training,đào tạo nội bộ,1744383435740,-1
+1272,1737,in-house expertise,chuyên môn nội bộ,1744383435741,-1
+1273,1738,reach one's potential,phát huy hết tiềm năng,1744383435741,-1
+1274,1738,untapped potential,tiềm năng chưa được khai thác,1744383435742,-1
+1275,1739,back-office support,hỗ trợ từ bộ phận hỗ trợ,1744383435743,-1
+1276,1739,back-office systems,hệ thống của bộ phận hỗ trợ,1744383435743,-1
+1277,1740,launch a campaign,khởi động một chiến dịch,1744383435744,-1
+1278,1740,run a campaign,thực hiện một chiến dịch,1744383435745,-1
+1279,1741,feel insecurity,cảm thấy bất an,1744383435746,-1
+1280,1741,economic insecurity,bất ổn kinh tế,1744383435746,-1
+1281,1742,compare insurance providers,so sánh các nhà cung cấp bảo hiểm,1744383435746,-1
+1282,1742,contact your insurance provider,liên hệ với nhà cung cấp bảo hiểm của bạn,1744383435747,-1
+1283,1743,receive compensation,nhận bồi thường,1744383435747,-1
+1284,1743,seek compensation,tìm kiếm bồi thường,1744383435748,-1
+1285,1744,commit to something,cam kết điều gì đó,1744383435748,-1
+1286,1744,make a commitment,đưa ra một cam kết,1744383435748,-1
+1287,1745,weigh short-term costs,cân nhắc chi phí ngắn hạn,1744383435749,-1
+1288,1745,manage short-term costs,quản lý chi phí ngắn hạn,1744383435749,-1
+1289,1746,realize long-term gains,hiện thực hóa lợi ích lâu dài,1744383435750,-1
+1290,1746,aim for long-term gains,hướng tới lợi ích lâu dài,1744383435750,-1
+1291,1747,reduce expenses,giảm chi phí,1744383435750,-1
+1292,1747,cover expenses,trang trải chi phí,1744383435751,-1
+1293,1748,issue an invoice,xuất hóa đơn,1744383435751,-1
+1294,1748,pay an invoice,thanh toán hóa đơn,1744383435751,-1
+1295,1749,offer a bribe,đưa hối lộ,1744383435752,-1
+1296,1749,accept a bribe,nhận hối lộ,1744383435752,-1
+1297,1750,corrupt practices,các hành vi tham nhũng,1744383435753,-1
+1298,1750,fight against corruption,đấu tranh chống tham nhũng,1744383435753,-1
+1299,1751,balance of payment deficit,thâm hụt cán cân thanh toán,1744383435753,-1
+1300,1751,balance of payment surplus,thặng dư cán cân thanh toán,1744383435754,-1
+1301,1752,improve the balance of trade,cải thiện cán cân thương mại,1744383435754,-1
+1302,1752,analyze the balance of trade,phân tích cán cân thương mại,1744383435755,-1
+1303,1753,draw up a budget,lập ngân sách,1744383435755,-1
+1304,1753,stick to the budget,tuân thủ ngân sách,1744383435756,-1
+1305,1754,calculate the cost of borrowing,tính toán chi phí đi vay,1744383435756,-1
+1306,1754,factors affecting the cost of borrowing,các yếu tố ảnh hưởng đến chi phí đi vay,1744383435757,-1
+1307,1755,consumer price index data,dữ liệu chỉ số giá tiêu dùng,1744383435757,-1
+1308,1755,calculate the consumer price index,tính toán chỉ số giá tiêu dùng,1744383435757,-1
+1309,1756,retail banking products,các sản phẩm ngân hàng bán lẻ,1744383435758,-1
+1310,1756,retail banking customer,khách hàng ngân hàng bán lẻ,1744383435758,-1
+1311,1757,commercial bank account,tài khoản ngân hàng thương mại,1744383435758,-1
+1312,1757,commercial bank loan,khoản vay ngân hàng thương mại,1744383435759,-1
+1313,1758,central bank governor,thống đốc ngân hàng trung ương,1744383435759,-1
+1314,1758,central bank intervention,sự can thiệp của ngân hàng trung ương,1744383435760,-1
+1315,1759,Treasury Secretary,Bộ trưởng Bộ Tài chính,1744383435760,-1
+1316,1759,Treasury bill,tín phiếu kho bạc,1744383435761,-1
+1317,1760,investment banking division,bộ phận ngân hàng đầu tư,1744383435761,-1
+1318,1760,investment banking analyst,chuyên viên phân tích ngân hàng đầu tư,1744383435762,-1
+1319,1601,keep-fit program,chương trình giữ dáng,1744383471152,-1
+1320,1601,keep-fit regime,chế độ giữ dáng,1744383471152,-1
+1321,1602,regular customer,khách hàng thường xuyên,1744383471153,-1
+1322,1602,on a regular basis,trên cơ sở thường xuyên,1744383471153,-1
+1323,1603,type 1 diabetes,tiểu đường tuýp 1,1744383471154,-1
+1324,1603,type 2 diabetes,tiểu đường tuýp 2,1744383471154,-1
+1325,1604,registered dietitian,chuyên gia dinh dưỡng đã đăng ký,1744383471155,-1
+1326,1606,body language,ngôn ngữ cơ thể,1744383471156,-1
+1327,1606,body temperature,nhiệt độ cơ thể,1744383471156,-1
+1328,1607,thin air,từ trên trời rơi xuống,1744383471157,-1
+1329,1607,thin line,ranh giới mong manh,1744383471157,-1
+1330,1608,dietary supplement,thực phẩm chức năng,1744383471158,-1
+1331,1608,dietary guidelines,hướng dẫn về chế độ ăn uống,1744383471158,-1
+1332,1609,fat chance,rất ít khả năng,1744383471159,-1
+1333,1609,the fat of the land,những thứ tốt nhất,1744383471159,-1
+1334,1614,food allergy,dị ứng thực phẩm,1744383471160,-1
+1335,1614,allergic to,dị ứng với,1744383471160,-1
+1336,1615,vitamin deficiency,thiếu vitamin,1744383471160,-1
+1337,1618,vegetarian diet,chế độ ăn chay,1744383471161,-1
+1338,1619,mineral deficiency,thiếu khoáng chất,1744383471161,-1
+1339,1620,earthquake drill,diễn tập động đất,1744383471162,-1
+1340,1620,earthquake zone,vùng động đất,1744383471163,-1
+1341,1622,flood warning,cảnh báo lũ,1744383471163,-1
+1342,1622,flood relief,cứu trợ lũ lụt,1744383471164,-1
+1343,1623,severe drought,hạn hán nghiêm trọng,1744383471164,-1
+1344,1627,tornado warning,cảnh báo lốc xoáy,1744383471166,-1
+1345,1629,hurricane season,mùa bão,1744383471166,-1
+1346,1629,hurricane warning,cảnh báo bão,1744383471166,-1
+1347,1630,stormy weather,thời tiết bão bùng,1744383471167,-1
+1348,1631,mandatory evacuation,sơ tán bắt buộc,1744383471168,-1
+1349,1635,take precautions,thực hiện các biện pháp phòng ngừa,1744383471169,-1
+1350,1637,in between,ở giữa,1744383471169,-1
+1351,1639,fall behind,tụt lại phía sau,1744383471170,-1
+1352,1650,bar stool,ghế đẩu ở quán bar,1744383471170,-1
+1353,1651,head chef,bếp trưởng,1744383471170,-1
+1354,1654,split the bill,chia hóa đơn,1744383471171,-1
+1355,1655,customer service,dịch vụ khách hàng,1744383471172,-1
+1356,1660,a glass of wine,một ly rượu vang,1744383471172,-1
+1357,1661,have breakfast,ăn sáng,1744383471172,-1
+1358,1662,have dinner,ăn tối,1744383471173,-1
+1359,1663,have lunch,ăn trưa,1744383471173,-1
+1360,1669,advanced technology,công nghệ tiên tiến,1744383471173,-1
+1361,1670,well-equipped,được trang bị tốt,1744383471174,-1
+1362,1672,graphic design,thiết kế đồ họa,1744383471174,-1
+1363,1676,press release,thông cáo báo chí,1744383471175,-1
+1364,1679,secure connection,kết nối an toàn,1744383471175,-1
+1365,1680,customer service,dịch vụ khách hàng,1744383471175,-1
+1366,1683,staff meeting,cuộc họp nhân viên,1744383471176,-1
+1367,1686,information technology,công nghệ thông tin,1744383471176,-1
+1368,1688,bank transfer,chuyển khoản ngân hàng,1744383471177,-1
+1369,1694,financial report,báo cáo tài chính,1744383471177,-1
+1370,1695,make an appointment,đặt một cuộc hẹn,1744383471177,-1

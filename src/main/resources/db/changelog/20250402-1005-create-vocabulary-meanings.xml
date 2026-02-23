@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.5.xsd">
+
+    <changeSet id="20250402-1005-create-vocabulary-meanings" author="system">
+        <createTable tableName="vocabulary_meanings">
+            <column name="id" type="int" autoIncrement="true">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+            <column name="vocabulary_id" type="int">
+                <constraints nullable="false"/>
+            </column>
+            <column name="word_type_id" type="int"/>
+            <column name="meaning_english" type="text"/>
+            <column name="meaning_vietnamese" type="text">
+                <constraints nullable="false"/>
+            </column>
+            <column name="created_at" type="bigint"/>
+            <column name="created_by" type="int"/>
+        </createTable>
+
+        <createIndex tableName="vocabulary_meanings" indexName="idx_vocabulary_meanings_vocabulary_id">
+            <column name="vocabulary_id"/>
+        </createIndex>
+
+        <createIndex tableName="vocabulary_meanings" indexName="idx_vocabulary_meanings_word_type_id">
+            <column name="word_type_id"/>
+        </createIndex>
+    </changeSet>
+</databaseChangeLog>

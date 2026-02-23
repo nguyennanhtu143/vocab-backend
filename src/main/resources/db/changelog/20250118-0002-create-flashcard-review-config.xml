@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.5.xsd">
+
+    <changeSet id="20250118-0002-create-flashcard-review-config" author="tantm">
+        <createTable tableName="flashcard_review_config">
+            <column name="id" type="bigint" autoIncrement="true">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+            <column name="user_id" type="bigint">
+                <constraints nullable="false" unique="true"/>
+            </column>
+            <column name="max_cards_per_day" type="int" defaultValue="15"/>
+            <column name="min_cards_per_day" type="int" defaultValue="10"/>
+            <column name="enable_daily_review" type="boolean" defaultValueBoolean="true"/>
+            <column name="enable_weekly_review" type="boolean" defaultValueBoolean="true"/>
+            <column name="review_time" type="varchar(5)" defaultValue="09:00">
+                <constraints nullable="false"/>
+            </column>
+            <column name="daily_review_cron" type="varchar(50)" defaultValue="0 0 9 * * ?">
+                <constraints nullable="false"/>
+            </column>
+            <column name="weekly_review_cron" type="varchar(50)" defaultValue="0 0 9 * * MON">
+                <constraints nullable="false"/>
+            </column>
+            <column name="is_active" type="boolean" defaultValueBoolean="true"/>
+            <column name="created_at" type="bigint"/>
+            <column name="last_updated_at" type="bigint"/>
+            <column name="created_by" type="bigint"/>
+            <column name="last_updated_by" type="bigint"/>
+        </createTable>
+
+        <createIndex tableName="flashcard_review_config" indexName="idx_flashcard_review_config_user_id">
+            <column name="user_id"/>
+        </createIndex>
+
+        <addForeignKeyConstraint baseTableName="flashcard_review_config"
+                                 baseColumnNames="user_id"
+                                 constraintName="fk_flashcard_review_config_user_id"
+                                 referencedTableName="users"
+                                 referencedColumnNames="id"/>
+    </changeSet>
+</databaseChangeLog>

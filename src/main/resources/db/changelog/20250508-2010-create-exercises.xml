@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.5.xsd">
+
+    <changeSet id="20250508-2010-create-exercises" author="tuna">
+        <createTable tableName="exercises">
+            <column name="id" type="bigint" autoIncrement="true">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+            <column name="title" type="varchar(255)"/>
+            <column name="description" type="text"/>
+            <column name="topic_id" type="int">
+                <constraints nullable="false"/>
+            </column>
+            <column name="level_id" type="int">
+                <constraints nullable="false"/>
+            </column>
+            <column name="exercise_type_id" type="int">
+                <constraints nullable="false"/>
+            </column>
+            <column name="time_limit" type="int"/>
+            <column name="total_questions" type="smallint"/>
+            <column name="passing_score" type="tinyint"/>
+            <column name="is_active" type="boolean"/>
+            <column name="created_at" type="bigint"/>
+            <column name="created_by" type="int"/>
+            <column name="last_updated_at" type="bigint"/>
+            <column name="last_updated_by" type="int"/>
+        </createTable>
+
+        <createIndex tableName="exercises" indexName="idx_exercises_topic_id">
+            <column name="topic_id"/>
+        </createIndex>
+        <createIndex tableName="exercises" indexName="idx_exercises_level_id">
+            <column name="level_id"/>
+        </createIndex>
+        <createIndex tableName="exercises" indexName="idx_exercises_exercise_type_id">
+            <column name="exercise_type_id"/>
+        </createIndex>
+
+
+    </changeSet>
+</databaseChangeLog>

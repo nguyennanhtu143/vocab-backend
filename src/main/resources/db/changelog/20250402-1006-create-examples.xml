@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.5.xsd">
+
+    <changeSet id="20250402-1006-create-examples" author="system">
+        <createTable tableName="examples">
+            <column name="id" type="int" autoIncrement="true">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+            <column name="vocabulary_id" type="int">
+                <constraints nullable="false"/>
+            </column>
+            <column name="example_english" type="text">
+                <constraints nullable="false"/>
+            </column>
+            <column name="example_vietnamese" type="text">
+                <constraints nullable="false"/>
+            </column>
+            <column name="audio_url" type="varchar(255)"/>
+            <column name="created_at" type="bigint"/>
+            <column name="created_by" type="int"/>
+        </createTable>
+
+        <createIndex tableName="examples" indexName="idx_examples_vocabulary_id">
+            <column name="vocabulary_id"/>
+        </createIndex>
+    </changeSet>
+
+</databaseChangeLog>

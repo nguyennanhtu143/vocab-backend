@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<databaseChangeLog
+  xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.5.xsd">
+
+  <changeSet id="20250730-0004-create-user-roadmap-stages" author="tuna">
+    <createTable tableName="user_roadmap_stages">
+      <column name="id" type="bigint" autoIncrement="true">
+        <constraints primaryKey="true" nullable="false"/>
+      </column>
+      <column name="user_id" type="bigint">
+        <constraints nullable="false"/>
+      </column>
+      <column name="stage_id" type="bigint">
+        <constraints nullable="false"/>
+      </column>
+      <column name="roadmap_id" type="bigint">
+        <constraints nullable="false"/>
+      </column>
+
+      <!-- status chuyển sang tinyint -->
+      <column name="status" type="tinyint" defaultValueNumeric="1">
+
+      </column>
+
+      <column name="best_test_score" type="int" defaultValueNumeric="0">
+      </column>
+      <column name="is_active" type="tinyint" defaultValueNumeric="1">
+        <constraints nullable="false"/>
+      </column>
+      <column name="created_by" type="bigint">
+      </column>
+      <column name="created_at" type="timestamp" defaultValueComputed="CURRENT_TIMESTAMP">
+      </column>
+      <column name="updated_by" type="bigint">
+      </column>
+      <column name="updated_at" type="timestamp" defaultValueComputed="CURRENT_TIMESTAMP">
+      </column>
+    </createTable>
+
+    <createIndex tableName="user_roadmap_stages" indexName="idx_user_status">
+      <column name="user_id"/>
+      <column name="status"/>
+    </createIndex>
+
+    <createIndex tableName="user_roadmap_stages" indexName="idx_stage_status">
+      <column name="stage_id"/>
+      <column name="status"/>
+    </createIndex>
+
+
+  </changeSet>
+
+
+  <changeSet id="20250730-0003-add-name-column" author="quangnv2410">
+    <addColumn tableName="user_roadmap_stages">
+      <column name="learning_status" type="tinyint" defaultValue="1">
+        <constraints nullable="true" />
+      </column>
+    </addColumn>
+  </changeSet>
+
+  <!-- Liquibase -->
+  <changeSet id="20250904-usr_rm_stage-uk" author="you">
+    <addUniqueConstraint tableName="user_roadmap_stages"
+      columnNames="user_id,roadmap_id,stage_id"
+      constraintName="uq_usr_rm_stage"/>
+  </changeSet>
+
+
+</databaseChangeLog>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.4.xsd">
+
+    <!-- Import CSV data with separate changesets and explicit columns -->
+    <changeSet id="20250411-001" author="data-initializer">
+        <loadData tableName="antonyms"
+                  file="db/data/csv/202504112201_antonyms.csv"
+                  separator=","
+                  quotchar="&quot;"
+                  encoding="UTF-8"
+                  usePreparedStatements="true">
+            <column name="id" type="NUMERIC"/>
+            <column name="vocabulary_id" type="NUMERIC"/>
+            <column name="antonym" type="STRING"/>
+            <column name="created_at" type="NUMERIC"/>
+            <column name="created_by" type="NUMERIC"/>
+        </loadData>
+    </changeSet>
+
+    <changeSet id="20250411-002" author="data-initializer">
+        <loadData tableName="common_structures"
+                  file="db/data/csv/202504112202_common_structures.csv"
+                  separator=","
+                  quotchar="&quot;"
+                  encoding="UTF-8"
+                  usePreparedStatements="true">
+            <column name="id" type="NUMERIC"/>
+            <column name="vocabulary_id" type="NUMERIC"/>
+            <column name="structure_english" type="STRING"/>
+            <column name="structure_vietnamese" type="STRING"/>
+            <column name="created_at" type="NUMERIC"/>
+            <column name="created_by" type="NUMERIC"/>
+        </loadData>
+    </changeSet>
+
+    <changeSet id="20250411-003" author="data-initializer">
+        <loadData tableName="examples"
+                  file="db/data/csv/202504112203_examples.csv"
+                  separator=","
+                  quotchar="&quot;"
+                  encoding="UTF-8"
+                  usePreparedStatements="true">
+            <column name="id" type="NUMERIC"/>
+            <column name="vocabulary_id" type="NUMERIC"/>
+            <column name="example_english" type="STRING"/>
+            <column name="example_vietnamese" type="STRING"/>
+            <column name="audio_url" type="STRING"/>
+            <column name="created_at" type="NUMERIC"/>
+            <column name="created_by" type="NUMERIC"/>
+        </loadData>
+    </changeSet>
+
+    <changeSet id="20250411-004" author="data-initializer">
+        <loadData tableName="related_words"
+                  file="db/data/csv/202504112204_related_words.csv"
+                  separator=","
+                  quotchar="&quot;"
+                  encoding="UTF-8"
+                  usePreparedStatements="true">
+            <column name="id" type="NUMERIC"/>
+            <column name="vocabulary_id" type="NUMERIC"/>
+            <column name="related_word" type="STRING"/>
+            <column name="created_at" type="NUMERIC"/>
+            <column name="created_by" type="NUMERIC"/>
+        </loadData>
+    </changeSet>
+
+    <changeSet id="20250411-005" author="data-initializer">
+        <loadData tableName="synonyms"
+                  file="db/data/csv/202504112205_synonyms.csv"
+                  separator=","
+                  quotchar="&quot;"
+                  encoding="UTF-8"
+                  usePreparedStatements="true">
+            <column name="id" type="NUMERIC"/>
+            <column name="vocabulary_id" type="NUMERIC"/>
+            <column name="synonym" type="STRING"/>
+            <column name="created_at" type="NUMERIC"/>
+            <column name="created_by" type="NUMERIC"/>
+        </loadData>
+    </changeSet>
+
+</databaseChangeLog>

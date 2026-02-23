@@ -1,0 +1,22 @@
+version: "3.9"
+
+services:
+  olh-vocabulary-learning:
+    build:
+      context: ../
+      dockerfile: ./docker/Dockerfile
+    container_name: olh-vocabulary-learning
+    ports:
+      - ${SERVER_PORT_EXTERNAL}:${SERVER_PORT_INTERNAL}
+    env_file:
+      - .env
+    networks:
+      - olh-vocabulary-learning
+    volumes:
+      - /etc/timezone:/etc/timezone:ro
+      - /etc/localtime:/etc/localtime:ro
+      - /web/FE/TEST/A05/build/statics:/statics
+
+networks:
+  olh-vocabulary-learning:
+    external: true

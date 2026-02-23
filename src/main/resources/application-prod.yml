@@ -1,0 +1,41 @@
+spring:
+  datasource:
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+    url: ${DB_URL}
+
+  data:
+    redis:
+      host: ${REDIS_HOST}
+      port: ${REDIS_PORT}
+
+jwt:
+  access-token:
+    secret-key: ${JWT_ACCESS_TOKEN_SECRET_KEY}
+    ttl: 2592000000
+  refresh-token:
+    secret-key: ${JWT_REFRESH_TOKEN_SECRET_KEY}
+    ttl: 2592000000
+
+aws:
+  s3:
+    bucket-name: ${AWS_BUCKET_NAME:vocab-learning-app-olh}
+    region: ${AWS_REGION:ap-southeast-2}
+    access-key: ${AWS_ACCESS_KEY}
+    secret-key: ${AWS_SECRET_KEY}
+    endpoint: ${AWS_ENDPOINT:https://s3.ap-southeast-2.amazonaws.com}
+
+supabase:
+  url: ${SUPABASE_URL:https://bmlxywkphefiyluvmnlq.supabase.co}
+  anon-key: ${SUPABASE_ANON_KEY}
+  jwt-secret: ${SUPABASE_JWT_SECRET}
+  storage:
+    buckets:
+      audio-files: ${SUPABASE_IMAGES_BUCKET:audio-files}
+      image-files: ${SUPABASE_AUDIOS_BUCKET:image-files}
+
+# Cấu hình Gemini AI
+app:
+  gemini:
+    api-key: ${GEMINI_API_KEY}
+    model: gemini-1.5-flash

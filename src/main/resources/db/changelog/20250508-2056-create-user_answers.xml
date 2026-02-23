@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.5.xsd">
+
+    <changeSet id="20250508-2056-create-user-answers" author="tuna">
+        <createTable tableName="user_answers">
+            <column name="id" type="int" autoIncrement="true">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+            <column name="exercise_result_id" type="int">
+                <constraints nullable="false"/>
+            </column>
+            <column name="question_id" type="int">
+                <constraints nullable="false"/>
+            </column>
+            <column name="answer_id" type="int">
+                <constraints nullable="false"/>
+            </column>
+            <column name="user_answer" type="text"/>
+            <column name="is_correct" type="boolean"/>
+            <column name="created_at" type="bigint"/>
+            <column name="created_by" type="int"/>
+            <column name="last_updated_at" type="bigint"/>
+            <column name="last_updated_by" type="int"/>
+        </createTable>
+
+        <createIndex tableName="user_answers" indexName="idx_user_answers_exercise_result_id">
+            <column name="exercise_result_id"/>
+        </createIndex>
+        <createIndex tableName="user_answers" indexName="idx_user_answers_question_id">
+            <column name="question_id"/>
+        </createIndex>
+        <createIndex tableName="user_answers" indexName="idx_user_answers_answer_id">
+            <column name="answer_id"/>
+        </createIndex>
+
+    </changeSet>
+</databaseChangeLog>

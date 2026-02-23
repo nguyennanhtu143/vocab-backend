@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<databaseChangeLog
+  xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.5.xsd">
+
+  <changeSet id="20250730-0002-create-stages" author="quangnv2410">
+    <createTable tableName="stages">
+      <column name="id" type="bigint" autoIncrement="true">
+        <constraints primaryKey="true" nullable="false"/>
+      </column>
+      <column name="roadmap_id" type="bigint">
+        <constraints nullable="false"/>
+      </column>
+      <column name="stage_number" type="int">
+        <constraints nullable="false"/>
+      </column>
+      <column name="title" type="varchar(255)">
+        <constraints nullable="false"/>
+      </column>
+      <column name="description" type="text">
+      </column>
+      <column name="word_count" type="int">
+        <constraints nullable="false"/>
+      </column>
+      <column name="pass_threshold" type="int" defaultValueNumeric="80">
+      </column>
+      <column name="is_active" type="tinyint" defaultValueNumeric="1">
+        <constraints nullable="false"/>
+      </column>
+      <column name="created_by" type="bigint">
+      </column>
+      <column name="created_at" type="timestamp" defaultValueComputed="CURRENT_TIMESTAMP">
+      </column>
+      <column name="updated_by" type="bigint">
+      </column>
+      <column name="updated_at" type="timestamp" defaultValueComputed="CURRENT_TIMESTAMP">
+      </column>
+    </createTable>
+
+    <createIndex tableName="stages" indexName="idx_roadmap_stage">
+      <column name="roadmap_id"/>
+      <column name="stage_number"/>
+    </createIndex>
+
+  </changeSet>
+
+</databaseChangeLog>

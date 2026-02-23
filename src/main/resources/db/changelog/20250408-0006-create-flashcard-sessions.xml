@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.5.xsd">
+
+    <changeSet id="20250408-0006-create-flashcard-sessions" author="tantm">
+        <createTable tableName="flashcard_sessions">
+            <column name="id" type="bigint" autoIncrement="true">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+            <column name="user_id" type="bigint">
+                <constraints nullable="false"/>
+            </column>
+            <column name="deck_id" type="bigint">
+                <constraints nullable="false"/>
+            </column>
+            <column name="cards_studied" type="int" defaultValue="0"/>
+            <column name="cards_correct" type="int" defaultValue="0"/>
+            <column name="estimated_time_minutes" type="int"/>
+            <column name="is_paused" type="boolean" defaultValueBoolean="false"/>
+            <column name="paused_at" type="bigint"/>
+            <column name="start_time" type="bigint"/>
+            <column name="end_time" type="bigint"/>
+            <column name="status" type="varchar(20)" defaultValue="IN_PROGRESS">
+                <constraints nullable="false"/>
+            </column>
+            <column name="created_at" type="bigint"/>
+            <column name="last_updated_at" type="bigint"/>
+            <column name="created_by" type="bigint"/>
+            <column name="last_updated_by" type="bigint"/>
+        </createTable>
+
+        <createIndex tableName="flashcard_sessions" indexName="idx_flashcard_sessions_user_id">
+            <column name="user_id"/>
+        </createIndex>
+        <createIndex tableName="flashcard_sessions" indexName="idx_flashcard_sessions_deck_id">
+            <column name="deck_id"/>
+        </createIndex>
+        <createIndex tableName="flashcard_sessions" indexName="idx_flashcard_sessions_start_time">
+            <column name="start_time"/>
+        </createIndex>
+
+        <addForeignKeyConstraint baseTableName="flashcard_sessions"
+                               baseColumnNames="user_id"
+                               constraintName="fk_flashcard_sessions_user"
+                               referencedTableName="users"
+                               referencedColumnNames="id"/>
+
+        <addForeignKeyConstraint baseTableName="flashcard_sessions"
+                               baseColumnNames="deck_id"
+                               constraintName="fk_flashcard_sessions_deck"
+                               referencedTableName="flashcard_decks"
+                               referencedColumnNames="id"/>
+    </changeSet>
+</databaseChangeLog> 

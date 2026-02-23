@@ -1,0 +1,2 @@
+"id","username","email","password_hash","full_name","avatar_url","role","last_login","is_active","created_at","last_updated_at","created_by","last_updated_by"
+1,sampleuser,sample.user@example.com,$2a$10$abcdefghijklmnopqrstuvwxyzABCDEFGH,Sample User,https://example.com/avatar.png,USER,,1,1712689200000,1712689200000,,

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.5.xsd">
+
+    <changeSet id="20250402-2001-add-foreign-keys" author="system">
+        <!-- Vocabularies Foreign Keys -->
+        <addForeignKeyConstraint baseTableName="vocabularies"
+                                 baseColumnNames="topic_id"
+                                 constraintName="fk_vocabularies_topic_id"
+                                 referencedTableName="topics"
+                                 referencedColumnNames="id"/>
+
+        <addForeignKeyConstraint baseTableName="vocabularies"
+                                 baseColumnNames="level_id"
+                                 constraintName="fk_vocabularies_level_id"
+                                 referencedTableName="levels"
+                                 referencedColumnNames="id"/>
+
+        <!-- Vocabulary Meanings Foreign Keys -->
+        <addForeignKeyConstraint baseTableName="vocabulary_meanings"
+                                 baseColumnNames="vocabulary_id"
+                                 constraintName="fk_vocabulary_meanings_vocabulary_id"
+                                 referencedTableName="vocabularies"
+                                 referencedColumnNames="id"/>
+
+        <addForeignKeyConstraint baseTableName="vocabulary_meanings"
+                                 baseColumnNames="word_type_id"
+                                 constraintName="fk_vocabulary_meanings_word_type_id"
+                                 referencedTableName="word_types"
+                                 referencedColumnNames="id"/>
+
+        <!-- Examples Foreign Keys -->
+        <addForeignKeyConstraint baseTableName="examples"
+                                 baseColumnNames="vocabulary_id"
+                                 constraintName="fk_examples_vocabulary_id"
+                                 referencedTableName="vocabularies"
+                                 referencedColumnNames="id"/>
+
+        <!-- Synonyms Foreign Keys -->
+        <addForeignKeyConstraint baseTableName="synonyms"
+                                 baseColumnNames="vocabulary_id"
+                                 constraintName="fk_synonyms_vocabulary_id"
+                                 referencedTableName="vocabularies"
+                                 referencedColumnNames="id"/>
+
+        <!-- Antonyms Foreign Keys -->
+        <addForeignKeyConstraint baseTableName="antonyms"
+                                 baseColumnNames="vocabulary_id"
+                                 constraintName="fk_antonyms_vocabulary_id"
+                                 referencedTableName="vocabularies"
+                                 referencedColumnNames="id"/>
+
+        <!-- Common Structures Foreign Keys -->
+        <addForeignKeyConstraint baseTableName="common_structures"
+                                 baseColumnNames="vocabulary_id"
+                                 constraintName="fk_common_structures_vocabulary_id"
+                                 referencedTableName="vocabularies"
+                                 referencedColumnNames="id"/>
+
+        <!-- Related Words Foreign Keys -->
+        <addForeignKeyConstraint baseTableName="related_words"
+                                 baseColumnNames="vocabulary_id"
+                                 constraintName="fk_related_words_vocabulary_id"
+                                 referencedTableName="vocabularies"
+                                 referencedColumnNames="id"/>
+
+        <!-- Favorite Vocabularies Foreign Keys - assuming users table exists -->
+        <addForeignKeyConstraint baseTableName="favorite_vocabularies"
+                                 baseColumnNames="vocabulary_id"
+                                 constraintName="fk_favorite_vocabularies_vocabulary_id"
+                                 referencedTableName="vocabularies"
+                                 referencedColumnNames="id"/>
+
+        <!-- Vocabulary User Notes Foreign Keys - assuming users table exists -->
+        <addForeignKeyConstraint baseTableName="vocabulary_user_notes"
+                                 baseColumnNames="vocabulary_id"
+                                 constraintName="fk_vocabulary_user_notes_vocabulary_id"
+                                 referencedTableName="vocabularies"
+                                 referencedColumnNames="id"/>
+    </changeSet>
+
+</databaseChangeLog>

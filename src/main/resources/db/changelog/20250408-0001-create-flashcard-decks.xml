@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.5.xsd">
+
+    <changeSet id="20250408-0001-create-flashcard-decks" author="tantm">
+        <createTable tableName="flashcard_decks">
+            <column name="id" type="bigint" autoIncrement="true">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+            <column name="name" type="varchar(255)">
+                <constraints nullable="false"/>
+            </column>
+            <column name="description" type="text"/>
+            <column name="is_system" type="boolean" defaultValueBoolean="false"/>
+            <column name="topic_id" type="int"/>
+            <column name="level_id" type="int"/>
+            <column name="image_url" type="varchar(255)"/>
+            <column name="card_count" type="int" defaultValue="0"/>
+            <column name="is_public" type="boolean" defaultValueBoolean="false"/>
+            <column name="progress_bar_color" type="varchar(50)" defaultValue="indigo"/>
+            <column name="is_active_selection" type="boolean" defaultValueBoolean="false"/>
+            <column name="status" type="varchar(20)" defaultValue="ACTIVE">
+                <constraints nullable="false"/>
+            </column>
+            <column name="created_at" type="bigint"/>
+            <column name="last_updated_at" type="bigint"/>
+            <column name="created_by" type="bigint"/>
+            <column name="last_updated_by" type="bigint"/>
+        </createTable>
+
+        <createIndex tableName="flashcard_decks" indexName="idx_flashcard_decks_name">
+            <column name="name"/>
+        </createIndex>
+        <createIndex tableName="flashcard_decks" indexName="idx_flashcard_decks_topic_id">
+            <column name="topic_id"/>
+        </createIndex>
+        <createIndex tableName="flashcard_decks" indexName="idx_flashcard_decks_level_id">
+            <column name="level_id"/>
+        </createIndex>
+        <createIndex tableName="flashcard_decks" indexName="idx_flashcard_decks_created_by">
+            <column name="created_by"/>
+        </createIndex>
+        <createIndex tableName="flashcard_decks" indexName="idx_flashcard_decks_is_public">
+            <column name="is_public"/>
+        </createIndex>
+
+        <addForeignKeyConstraint baseTableName="flashcard_decks"
+                               baseColumnNames="topic_id"
+                               constraintName="fk_flashcard_decks_topic"
+                               referencedTableName="topics"
+                               referencedColumnNames="id"/>
+
+        <addForeignKeyConstraint baseTableName="flashcard_decks"
+                               baseColumnNames="level_id"
+                               constraintName="fk_flashcard_decks_level"
+                               referencedTableName="levels"
+                               referencedColumnNames="id"/>
+
+        <addForeignKeyConstraint baseTableName="flashcard_decks"
+                               baseColumnNames="created_by"
+                               constraintName="fk_flashcard_decks_created_by"
+                               referencedTableName="users"
+                               referencedColumnNames="id"/>
+    </changeSet>
+</databaseChangeLog> 

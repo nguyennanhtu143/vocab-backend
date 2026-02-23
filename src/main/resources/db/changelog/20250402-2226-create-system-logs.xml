@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.5.xsd">
+
+    <changeSet id="20250402-2226-create-system-logs" author="tantm">
+        <createTable tableName="system_logs">
+            <column name="id" type="bigint" autoIncrement="true">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+            <column name="action" type="varchar(255)">
+                <constraints nullable="false"/>
+            </column>
+            <column name="action_type" type="varchar(50)">
+                <constraints nullable="false"/>
+            </column>
+            <column name="details" type="text"/>
+            <column name="ip_address" type="varchar(45)"/>
+            <column name="created_at" type="bigint"/>
+            <column name="last_updated_at" type="bigint"/>
+            <column name="created_by" type="bigint"/>
+            <column name="last_updated_by" type="bigint"/>
+        </createTable>
+
+        <createIndex tableName="system_logs" indexName="idx_system_logs_created_at">
+            <column name="created_at"/>
+        </createIndex>
+    </changeSet>
+
+</databaseChangeLog> 

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.5.xsd">
+
+    <changeSet id="20250408-0002-create-user-flashcard-decks" author="tantm">
+        <createTable tableName="user_flashcard_decks">
+            <column name="id" type="bigint" autoIncrement="true">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+            <column name="user_id" type="bigint">
+                <constraints nullable="false"/>
+            </column>
+            <column name="deck_id" type="bigint">
+                <constraints nullable="false"/>
+            </column>
+            <column name="is_favorited" type="boolean" defaultValueBoolean="false"/>
+            <column name="last_studied_at" type="bigint"/>
+            <column name="progress_percent" type="decimal(5,2)" defaultValue="0"/>
+            <column name="created_at" type="bigint"/>
+            <column name="last_updated_at" type="bigint"/>
+            <column name="created_by" type="bigint"/>
+            <column name="last_updated_by" type="bigint"/>
+        </createTable>
+
+        <createIndex tableName="user_flashcard_decks" indexName="idx_user_flashcard_decks_user_id">
+            <column name="user_id"/>
+        </createIndex>
+        <createIndex tableName="user_flashcard_decks" indexName="idx_user_flashcard_decks_deck_id">
+            <column name="deck_id"/>
+        </createIndex>
+        <addUniqueConstraint tableName="user_flashcard_decks" 
+                           columnNames="user_id, deck_id" 
+                           constraintName="uk_user_flashcard_decks_user_deck"/>
+
+        <addForeignKeyConstraint baseTableName="user_flashcard_decks"
+                               baseColumnNames="user_id"
+                               constraintName="fk_user_flashcard_decks_user"
+                               referencedTableName="users"
+                               referencedColumnNames="id"/>
+
+        <addForeignKeyConstraint baseTableName="user_flashcard_decks"
+                               baseColumnNames="deck_id"
+                               constraintName="fk_user_flashcard_decks_deck"
+                               referencedTableName="flashcard_decks"
+                               referencedColumnNames="id"/>
+    </changeSet>
+</databaseChangeLog> 

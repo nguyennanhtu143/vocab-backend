@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.5.xsd">
+
+    <changeSet id="20250408-0004-create-flashcard-settings" author="tantm">
+        <createTable tableName="flashcard_settings">
+            <column name="id" type="bigint" autoIncrement="true">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+            <column name="user_id" type="bigint">
+                <constraints nullable="false" unique="true"/>
+            </column>
+            <column name="cards_per_session" type="int" defaultValue="20"/>
+            <column name="card_face_order" type="varchar(20)" defaultValue="ENGLISH_FIRST">
+                <constraints nullable="false"/>
+            </column>
+            <column name="auto_audio" type="boolean" defaultValueBoolean="true"/>
+            <column name="show_examples" type="boolean" defaultValueBoolean="true"/>
+            <column name="created_at" type="bigint"/>
+            <column name="last_updated_at" type="bigint"/>
+            <column name="created_by" type="bigint"/>
+            <column name="last_updated_by" type="bigint"/>
+        </createTable>
+
+        <createIndex tableName="flashcard_settings" indexName="idx_flashcard_settings_user_id">
+            <column name="user_id"/>
+        </createIndex>
+
+        <addForeignKeyConstraint baseTableName="flashcard_settings"
+                                 baseColumnNames="user_id"
+                                 constraintName="fk_flashcards_user_id"
+                                 referencedTableName="users"
+                                 referencedColumnNames="id"/>
+    </changeSet>
+</databaseChangeLog>

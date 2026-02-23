@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<databaseChangeLog
+  xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.5.xsd">
+
+  <changeSet id="20250730-0001-create-roadmaps" author="quangnv2410">
+    <createTable tableName="roadmaps">
+      <column name="id" type="bigint" autoIncrement="true">
+        <constraints primaryKey="true" nullable="false"/>
+      </column>
+      <column name="title" type="varchar(255)">
+        <constraints nullable="false"/>
+      </column>
+      <column name="description" type="text"/>
+
+      <!-- Chuyển thành tinyint -->
+      <column name="difficulty_level" type="tinyint">
+        <constraints nullable="false"/>
+      </column>
+
+      <column name="total_words" type="int">
+        <constraints nullable="false"/>
+      </column>
+      <column name="estimated_duration_days" type="int"/>
+
+      <!-- Chuyển thành tinyint -->
+      <column name="category" type="tinyint">
+        <constraints nullable="false"/>
+      </column>
+
+      <column name="is_featured" type="boolean" defaultValueBoolean="false"/>
+      <column name="is_active" type="tinyint" defaultValueNumeric="1">
+        <constraints nullable="false"/>
+      </column>
+      <column name="created_by" type="bigint"/>
+      <column name="created_at" type="timestamp" defaultValueComputed="CURRENT_TIMESTAMP"/>
+      <column name="updated_by" type="bigint"/>
+      <column name="updated_at" type="timestamp" defaultValueComputed="CURRENT_TIMESTAMP"/>
+    </createTable>
+
+    <createIndex tableName="roadmaps" indexName="idx_difficulty_category">
+      <column name="difficulty_level"/>
+      <column name="category"/>
+    </createIndex>
+
+    <createIndex tableName="roadmaps" indexName="idx_featured">
+      <column name="is_featured"/>
+    </createIndex>
+  </changeSet>
+
+</databaseChangeLog>

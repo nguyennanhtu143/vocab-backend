@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.5.xsd">
+
+    <changeSet id="20250402-1004-create-vocabularies" author="system">
+        <createTable tableName="vocabularies">
+            <column name="id" type="int" autoIncrement="true">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+            <column name="word" type="varchar(255)">
+                <constraints nullable="false"/>
+            </column>
+            <column name="pronunciation" type="varchar(255)"/>
+            <column name="image_url" type="varchar(255)"/>
+            <column name="audio_url" type="varchar(255)"/>
+            <column name="notes" type="text"/>
+            <column name="public_notes" type="text"/>
+            <column name="topic_id" type="int"/>
+            <column name="level_id" type="int"/>
+            <column name="toeic_score_range" type="varchar(50)"/>
+            <column name="word_ngram" type="text">
+                <constraints nullable="true"/>
+            </column>
+            <column name="status" type="varchar(20)" defaultValue="ACTIVE"/>
+            <column name="created_at" type="bigint"/>
+            <column name="created_by" type="int"/>
+            <column name="last_updated_at" type="bigint"/>
+            <column name="last_updated_by" type="int"/>
+        </createTable>
+
+        <createIndex tableName="vocabularies" indexName="idx_vocabularies_word">
+            <column name="word"/>
+        </createIndex>
+
+        <createIndex tableName="vocabularies" indexName="idx_vocabularies_topic_id">
+            <column name="topic_id"/>
+        </createIndex>
+
+        <createIndex tableName="vocabularies" indexName="idx_vocabularies_level_id">
+            <column name="level_id"/>
+        </createIndex>
+
+        <sql dbms="mysql,mariadb">
+            ALTER TABLE vocabularies
+                ADD FULLTEXT INDEX ft_vocabulary_ngram (word_ngram) WITH PARSER ngram;
+        </sql>
+    </changeSet>
+</databaseChangeLog>
